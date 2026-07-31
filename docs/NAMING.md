@@ -39,7 +39,7 @@ e episódios sempre usam dois dígitos.
 Acrescente `-dev` à versão:
 
 ```text
-The.Daemon.2024.1080p.Amazon.EAC3.H264.pt-BR.v1.1.0-dev.srt
+The.Daemon.2024.1080p.Amazon.H264.EAC3.pt-BR.v1.1.0-dev.srt
 ```
 
 Arquivos `-dev`, fontes EN, checkpoints e experimentos nunca entram em
@@ -49,4 +49,3 @@ Arquivos `-dev`, fontes EN, checkpoints e experimentos nunca entram em
 
 O nome ajuda humanos e gerenciadores, mas não prova compatibilidade. O manifesto
 deve registrar duração, FPS, nome do release, hashes e outras edições testadas.
-

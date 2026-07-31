@@ -1,0 +1,54 @@
+name: Propor uma tradução
+description: Proponha um filme ou uma série para tradução ou revisão em PT-BR.
+title: "[Proposta] "
+labels:
+  - proposal
+body:
+  - type: dropdown
+    id: media_type
+    attributes:
+      label: Tipo
+      options:
+        - Filme
+        - Série
+    validations:
+      required: true
+  - type: input
+    id: tmdb_id
+    attributes:
+      label: TMDB ID
+      placeholder: "1320320"
+    validations:
+      required: true
+  - type: input
+    id: imdb_id
+    attributes:
+      label: IMDb ID
+      placeholder: tt23002208
+  - type: input
+    id: title
+    attributes:
+      label: Título e ano
+      placeholder: The Dæmon (2024)
+    validations:
+      required: true
+  - type: textarea
+    id: release
+    attributes:
+      label: Edição ou release disponível
+      description: Informe nome, duração, FPS, fonte e demais dados conhecidos.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Legenda inglesa
+      description: Informe idioma, CC/SDH, origem e problemas já conhecidos.
+  - type: checkboxes
+    id: duplicate
+    attributes:
+      label: Verificação
+      options:
+        - label: Pesquisei o TMDB ID nas issues, branches, PRs e em `subtitles/`.
+          required: true
+

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Traduzir e revisar legendas"
+  short_description: "Tradução PT-BR com revisão crítica completa"
+  default_prompt: "Use $translate-review-subtitles para traduzir e revisar esta legenda EN para PT-BR."

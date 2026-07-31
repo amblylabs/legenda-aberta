@@ -1,0 +1,51 @@
+schema_version: 1
+
+media:
+  type: movie # movie | series
+  tmdb_id: 0
+  imdb_id: null
+  title: ""
+  original_title: ""
+  year: 0
+  season: null
+  episode: null
+
+workflow:
+  branch: "movie/0"
+  status: proposed
+  translator: null
+  linguistic_reviewer: null
+  playback_reviewer: null
+  playback_edition: null
+  playback_completed_at: null
+
+reference_release:
+  name: ""
+  duration_ms: null
+  fps: null
+  resolution: null
+  source: null
+  video_codec: null
+  audio_codec: null
+  release_group: null
+  media_hash: null
+
+source_subtitle:
+  path: ""
+  language: en
+  closed_captions: null
+  sha256: ""
+  cue_count: null
+
+translation:
+  path: ""
+  language: pt-BR
+  version: 0.1.0-dev
+  previous_release: null
+  sha256: ""
+  cue_count: null
+  model: null
+  checkpoint: null
+
+history: []
+

@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Chaves locais, se futuramente necessárias.
+.env
+
+# Checkpoints e saídas locais de tradução.
+*.checkpoint.json
+.ollama/
+
+# Arquivos de mídia nunca pertencem ao repositório.
+*.mkv
+*.mp4
+*.avi
+*.mov

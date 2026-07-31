@@ -33,7 +33,7 @@ SHA-256: 937c5c00815ed3875cc3e0f3268eab92747e7891f32cb625cb04967b458d94d1
 Legenda PT-BR:
 
 ```text
-projects/movie/1320320/archive/The.Daemon.2024.1080p.Amazon.EAC3.H264.pt-BR.v1.0.0.srt
+projects/movie/1320320/archive/The.Daemon.2024.1080p.Amazon.H264.EAC3.pt-BR.v1.0.0.srt
 SHA-256: f17dea31a8ecdabd8d770d0844e6b3f22238b7d9280327dfdbdf60fc8c1d3124
 ```
 

@@ -1,0 +1,62 @@
+schema_version: 1
+
+media:
+  type: movie
+  tmdb_id: 1320320
+  imdb_id: tt23002208
+  title: The Daemon
+  original_title: The Dæmon
+  year: 2024
+  season: null
+  episode: null
+
+workflow:
+  branch: movie/1320320
+  status: linguistic_review_required
+  translator: null
+  linguistic_reviewer: null
+  playback_reviewer: null
+  playback_edition: null
+  playback_completed_at: null
+  audit: reports/THE-DAEMON-SUBTITLE-AUDIT.md
+
+reference_release:
+  # Preservado do nome recebido. Fonte, canais e release group ainda precisam
+  # ser confirmados diretamente na mídia antes do próximo release.
+  name: The.Daemon.2024.1080p.Amazon.EAC3.H264
+  duration_ms: null
+  fps: null
+  resolution: 1080p
+  source: Amazon
+  video_codec: H264
+  audio_codec: EAC3
+  release_group: null
+  media_hash: null
+
+source_subtitle:
+  path: projects/movie/1320320/source/The.Daemon.2024.English.CC.srt
+  language: en
+  closed_captions: true
+  sha256: 937c5c00815ed3875cc3e0f3268eab92747e7891f32cb625cb04967b458d94d1
+  cue_count: 1572
+
+translation:
+  path: projects/movie/1320320/working/The.Daemon.2024.1080p.Amazon.EAC3.H264.pt-BR.v1.1.0-dev.srt
+  language: pt-BR
+  version: 1.1.0-dev
+  previous_release: 1.0.0
+  sha256: f17dea31a8ecdabd8d770d0844e6b3f22238b7d9280327dfdbdf60fc8c1d3124
+  cue_count: 1572
+  model: translategemma:12b
+  checkpoint: projects/movie/1320320/working/.The.Daemon.2024.pt-BR.v1.1.0.checkpoint.json
+
+history:
+  - version: 1.0.0
+    status: recalled
+    path: projects/movie/1320320/archive/The.Daemon.2024.1080p.Amazon.EAC3.H264.pt-BR.v1.0.0.srt
+    sha256: f17dea31a8ecdabd8d770d0844e6b3f22238b7d9280327dfdbdf60fc8c1d3124
+    reason: Falhas linguísticas e contextuais confirmadas após feedback.
+  - version: 1.1.0-dev
+    status: linguistic_review_required
+    note: Cópia inicial da v1.0.0; nenhuma correção aplicada ainda.
+

@@ -1,0 +1,6730 @@
+1
+00:00:01,601 --> 00:00:04,337
+(música dramática)
+
+2
+00:00:07,007 --> 00:00:12,212
+- (ruído de raspagem na tela)
+- (música tensa e misteriosa)
+
+3
+00:00:13,246 --> 00:00:16,850
+- (música sinistra)
+- (vozes sussurrando)
+
+4
+00:00:16,850 --> 00:00:19,519
+(estática)
+
+5
+00:00:20,520 --> 00:00:23,256
+(água borbulhando)
+
+6
+00:00:27,260 --> 00:00:30,497
+(água jorrando)
+
+7
+00:00:30,497 --> 00:00:33,233
+(água espirrando)
+
+8
+00:00:34,667 --> 00:00:37,504
+(água jorrando)
+
+9
+00:00:37,504 --> 00:00:42,509
+- (vento uivando)
+- (água respingando)
+
+10
+00:00:45,245 --> 00:00:48,281
+(música tensa)
+
+11
+00:00:51,551 --> 00:00:54,988
+(música intensa e ameaçadora)
+
+12
+00:01:01,661 --> 00:01:04,397
+(vento uivando)
+
+13
+00:01:06,266 --> 00:01:09,769
+(música tensa e misteriosa)
+
+14
+00:01:12,405 --> 00:01:14,908
+(pássaros cacarejando)
+
+15
+00:01:14,908 --> 00:01:18,111
+(música tensa)
+
+16
+00:01:18,111 --> 00:01:20,880
+(pássaros cantando)
+
+17
+00:01:22,782 --> 00:01:24,250
+(insetos cantando)
+
+18
+00:01:24,250 --> 00:01:27,787
+- (música solene e tensa)
+
+19
+00:01:29,055 --> 00:01:32,058
+(música tensa)
+
+20
+00:01:36,296 --> 00:01:38,264
+(pássaros cantando)
+
+21
+00:01:38,264 --> 00:01:40,633
+(música tensa continua)
+
+22
+00:01:40,633 --> 00:01:44,404
+(caneta batendo e arranhando)
+
+23
+00:01:52,445 --> 00:01:56,282
+(música tensa continua)
+
+24
+00:02:05,658 --> 00:02:10,730
+(caneta continua
+batendo e arranhando)
+
+25
+00:02:10,730 --> 00:02:14,534
+(música tensa continua)
+
+26
+00:02:16,836 --> 00:02:19,606
+(água respingando)
+
+27
+00:02:23,443 --> 00:02:26,679
+(música tensa continua)
+
+28
+00:02:26,679 --> 00:02:31,651
+- (pele estalando)
+- (música tensa e misteriosa)
+
+29
+00:02:31,651 --> 00:02:34,354
+- (pele rasgando)
+- (sangue respingando)
+
+30
+00:02:34,354 --> 00:02:37,790
+(música dramática intensa)
+
+31
+00:02:38,858 --> 00:02:43,863
+- (música tensa e misteriosa)
+- (sangue respingando)
+
+32
+00:02:46,166 --> 00:02:49,335
+(música suave e sinistra)
+
+33
+00:02:49,335 --> 00:02:52,338
+(música tensa)
+
+34
+00:02:55,341 --> 00:02:58,111
+(respiração ofegante)
+
+35
+00:03:01,381 --> 00:03:05,218
+(música tensa continua)
+
+36
+00:03:07,820 --> 00:03:11,558
+(caneta batendo e arranhando)
+
+37
+00:03:12,892 --> 00:03:16,729
+(música tensa continua)
+
+38
+00:03:21,501 --> 00:03:22,569
+(suspiros)
+
+39
+00:03:22,569 --> 00:03:25,438
+(caneta continua
+batendo e arranhando)
+
+40
+00:03:25,438 --> 00:03:28,441
+(música lenta e solene)
+
+41
+00:03:36,549 --> 00:03:40,386
+(música lenta e solene continua)
+
+42
+00:03:42,055 --> 00:03:45,458
+(música lenta e tensa)
+
+43
+00:03:54,267 --> 00:03:56,636
+(música lenta e tensa
+continua)
+
+44
+00:03:56,636 --> 00:03:58,938
+(música dramática)
+
+45
+00:03:58,938 --> 00:04:03,943
+- (pássaros cantando)
+- (música suave e sinistra)
+
+46
+00:04:09,215 --> 00:04:13,186
+(música lenta, solene e tensa)
+
+47
+00:04:21,427 --> 00:04:23,429
+(música lenta, solene e tensa
+continua)
+
+48
+00:04:23,429 --> 00:04:26,432
+(criatura rangendo)
+
+49
+00:04:29,235 --> 00:04:31,337
+(criatura rugindo)
+
+50
+00:04:31,337 --> 00:04:33,973
+(música tensa e ameaçadora)
+
+51
+00:04:38,778 --> 00:04:42,782
+(música tensa e ameaçadora continua)
+
+52
+00:04:50,590 --> 00:04:53,493
+(criatura rugindo)
+
+53
+00:05:00,967 --> 00:05:05,972
+(música tensa)
+
+54
+00:05:09,342 --> 00:05:12,011
+(telefone tocando)
+
+55
+00:05:17,850 --> 00:05:21,120
+(Tom suspira e geme)
+
+56
+00:05:23,089 --> 00:05:24,257
+[Tom] Alô?
+
+57
+00:05:25,858 --> 00:05:26,859
+Sim.
+
+58
+00:05:27,560 --> 00:05:28,728
+Sim, sou eu.
+
+59
+00:05:29,329 --> 00:05:30,830
+[Kathy] Tom, quem é você?
+
+60
+00:05:32,532 --> 00:05:33,566
+Sim?
+
+61
+00:05:35,401 --> 00:05:36,969
+Sim, é meu pai.
+
+62
+00:05:40,573 --> 00:05:43,976
+(Tom respira fundo)
+
+63
+00:05:43,976 --> 00:05:44,844
+Ok.
+
+64
+00:05:50,583 --> 00:05:51,851
+(suspiro) Ok.
+
+65
+00:05:54,020 --> 00:05:55,054
+Obrigado.
+
+66
+00:05:58,191 --> 00:05:59,992
+- [Kathy] O que aconteceu?
+- (Tom suspira)
+
+67
+00:06:01,227 --> 00:06:02,128
+Tom?
+
+68
+00:06:03,062 --> 00:06:04,397
+[Tom] Meu Deus.
+
+69
+00:06:05,398 --> 00:06:06,833
+[Kathy]
+Espere, o que aconteceu, Tom?
+
+70
+00:06:08,968 --> 00:06:10,169
+(Tom suspira)
+
+71
+00:06:10,870 --> 00:06:12,205
+(porta range e estala)
+
+72
+00:06:12,205 --> 00:06:13,506
+[Tom] Ele finalmente se foi.
+
+73
+00:06:15,174 --> 00:06:18,010
+- (porta bate)
+- (música solene e tensa)
+
+74
+00:06:18,010 --> 00:06:19,178
+(Kathy suspira)
+
+75
+00:06:22,515 --> 00:06:25,451
+(música tensa)
+
+76
+00:06:25,451 --> 00:06:28,221
+(som de vento)
+
+77
+00:06:35,228 --> 00:06:38,164
+- (água borbulhando)
+- (tom agudo)
+
+78
+00:06:38,164 --> 00:06:41,534
+(música lenta e tensa)
+
+79
+00:06:47,039 --> 00:06:49,442
+(relógio tic tac)
+
+80
+00:06:49,442 --> 00:06:50,576
+(interruptor clicando)
+
+81
+00:06:51,911 --> 00:06:53,613
+(Mani suspira)
+
+82
+00:06:54,447 --> 00:06:59,252
+- (som de objeto caindo)
+- (música lenta e tensa)
+
+83
+00:06:59,252 --> 00:07:00,286
+Como você se sente?
+
+84
+00:07:04,824 --> 00:07:06,025
+Como eu deveria me sentir?
+
+85
+00:07:10,830 --> 00:07:12,231
+Mani, a meditação
+
+86
+00:07:12,231 --> 00:07:13,666
+é sobre...
+
+87
+00:07:14,901 --> 00:07:17,203
+se conectar consigo mesmo,
+
+88
+00:07:17,203 --> 00:07:18,671
+ganhar controle...
+
+89
+00:07:20,039 --> 00:07:21,941
+(soluço) Acho que
+
+90
+00:07:21,941 --> 00:07:24,777
+eu já assumi o controle da minha vida
+o suficiente.
+
+91
+00:07:26,979 --> 00:07:28,614
+Sabe,
+isso não precisa ser
+
+92
+00:07:28,614 --> 00:07:29,916
+apenas uma condição da
+sua liberdade condicional.
+
+93
+00:07:31,617 --> 00:07:33,786
+Você pode escolher
+tirar algo de positivo disso.
+
+94
+00:07:35,788 --> 00:07:37,990
+Vamos lá, estamos nisso
+há algumas semanas.
+
+95
+00:07:40,226 --> 00:07:43,162
+Só... converse comigo como uma amiga.
+
+96
+00:07:43,930 --> 00:07:45,465
+Estou bem, (risada).
+
+97
+00:07:46,833 --> 00:07:50,436
+Você, você realmente acha que eu preciso
+de alguém como você para ser minha amiga?
+
+98
+00:07:51,504 --> 00:07:53,539
+Você não sabe
+absolutamente nada sobre mim.
+
+99
+00:07:54,841 --> 00:07:55,842
+Eu sei o suficiente.
+
+100
+00:07:58,010 --> 00:07:59,846
+Eu sei que você não faz ideia
+
+101
+00:08:01,013 --> 00:08:02,782
+do que é sentir uma dor de verdade.
+
+102
+00:08:03,449 --> 00:08:04,851
+[Jess] Então, você está com dor?
+
+103
+00:08:05,618 --> 00:08:07,520
+Ok, então me fale sobre isso.
+
+104
+00:08:09,121 --> 00:08:10,022
+Estou bem.
+
+105
+00:08:13,960 --> 00:08:16,863
+(bufa) Então, temos,
+o que, 45 minutos para terminar?
+
+106
+00:08:23,035 --> 00:08:24,570
+(Mani suspira)
+
+107
+00:08:31,344 --> 00:08:34,580
+(música tensa e sombria)
+
+108
+00:08:42,855 --> 00:08:44,824
+(música tensa e sombria continua)
+
+109
+00:08:44,824 --> 00:08:46,025
+Quando eu tinha dez anos,
+
+110
+00:08:47,193 --> 00:08:49,028
+minha mãe costumava triturar oxicodona
+
+111
+00:08:49,028 --> 00:08:50,730
+e colocar no meu cereal,
+
+112
+00:08:53,699 --> 00:08:55,535
+com muito açúcar
+para disfarçar o gosto.
+
+113
+00:08:55,535 --> 00:08:57,336
+Ela chamava de Super Sucrilhos,
+
+114
+00:08:59,005 --> 00:09:00,740
+e foi assim que fiquei viciado.
+
+115
+00:09:00,740 --> 00:09:03,776
+(música tensa e sombria)
+
+116
+00:09:03,776 --> 00:09:05,545
+[Jess] Meu pai gostava da minha mãe drogada,
+
+117
+00:09:07,079 --> 00:09:09,849
+e minha mãe gostava de mim drogada, então.
+
+118
+00:09:09,849 --> 00:09:13,085
+(música tensa e sombria continua)
+
+119
+00:09:13,085 --> 00:09:14,353
+[Jess] (bufa) União familiar.
+
+120
+00:09:16,055 --> 00:09:18,324
+A orientadora da escola, Linda,
+
+121
+00:09:18,891 --> 00:09:20,726
+percebeu o que estava acontecendo...
+
+122
+00:09:22,929 --> 00:09:27,266
+então a polícia apareceu
+e me levou com eles.
+
+123
+00:09:28,167 --> 00:09:31,604
+E eu fiquei com a Linda
+por duas semanas
+
+124
+00:09:31,604 --> 00:09:33,239
+me desintoxicando com cereal matinal.
+
+125
+00:09:35,575 --> 00:09:38,110
+Depois, fui para lares temporários, um...
+
+126
+00:09:40,646 --> 00:09:43,082
+Sabe como é, tudo
+é sobre os cheques do governo
+
+127
+00:09:43,082 --> 00:09:44,650
+e não sobre as crianças.
+
+128
+00:09:44,650 --> 00:09:46,419
+Mas eu devo ter feito
+uma boa primeira impressão
+
+129
+00:09:46,419 --> 00:09:49,188
+porque a orientadora voltou,
+
+130
+00:09:50,823 --> 00:09:52,258
+e eu pude morar com ela.
+
+131
+00:09:54,660 --> 00:09:57,930
+(música suave e reflexiva)
+
+132
+00:10:00,967 --> 00:10:02,835
+No mesmo dia em que minha
+mãe morreu de overdose.
+
+133
+00:10:07,406 --> 00:10:08,908
+O melhor dia da minha vida.
+
+134
+00:10:11,577 --> 00:10:14,480
+Então, eu só estou tentando ajudar
+as pessoas da mesma forma que ela me ajudou.
+
+135
+00:10:17,650 --> 00:10:18,985
+Bem, então...
+
+136
+00:10:20,653 --> 00:10:23,089
+você espera que eu sinta
+algo em relação a isso, Jess?
+
+137
+00:10:26,425 --> 00:10:28,394
+É para eu sentir remorso?
+
+138
+00:10:31,297 --> 00:10:33,299
+É para eu sentir empatia?
+
+139
+00:10:33,299 --> 00:10:36,702
+(música suave e tensa)
+
+140
+00:10:39,472 --> 00:10:42,308
+Como diabos
+você espera me ajudar?
+
+141
+00:10:43,342 --> 00:10:46,045
+Parece que você está aqui
+para resolver seus próprios problemas.
+
+142
+00:10:48,014 --> 00:10:51,050
+(música tensa e solene)
+
+143
+00:10:57,590 --> 00:11:02,595
+- (Mani bufa)
+- (música tensa)
+
+144
+00:11:10,870 --> 00:11:12,004
+(música tensa continua)
+
+145
+00:11:12,004 --> 00:11:13,305
+Você é fraca...
+
+146
+00:11:15,274 --> 00:11:17,543
+uma patética e insignificante garota.
+
+147
+00:11:17,543 --> 00:11:21,280
+(música tensa continua)
+
+148
+00:11:21,280 --> 00:11:22,748
+Reflita sobre isso.
+
+149
+00:11:24,383 --> 00:11:26,052
+(ofega)
+
+150
+00:11:26,052 --> 00:11:27,353
+(cadeira bate no chão)
+
+151
+00:11:28,921 --> 00:11:30,623
+Até a próxima, Jess.
+
+152
+00:11:31,624 --> 00:11:32,925
+Tenha um bom dia.
+
+153
+00:11:35,061 --> 00:11:36,328
+(porta bate)
+
+154
+00:11:36,328 --> 00:11:40,066
+(música tensa continua)
+
+155
+00:11:42,368 --> 00:11:45,304
+(cadeira bate e arranha o chão)
+
+156
+00:11:45,304 --> 00:11:48,307
+(música suave e solene)
+
+157
+00:11:51,010 --> 00:11:52,578
+(suspira)
+
+158
+00:11:55,481 --> 00:11:59,318
+(música suave e solene continua)
+
+159
+00:12:08,928 --> 00:12:13,866
+- (sirenes)
+- (música suave e reflexiva)
+
+160
+00:12:15,701 --> 00:12:19,071
+(som de serra elétrica)
+
+161
+00:12:19,071 --> 00:12:20,673
+(som de furadeira)
+
+162
+00:12:20,673 --> 00:12:22,541
+(barulho de martelo)
+
+163
+00:12:22,541 --> 00:12:24,110
+(ruído de máquinas)
+
+164
+00:12:24,110 --> 00:12:26,979
+(pessoas conversando)
+
+165
+00:12:33,152 --> 00:12:35,454
+Ei, Dean? Ei, Dean!
+
+166
+00:12:36,222 --> 00:12:38,257
+Vamos preparar esses arcos
+para envio.
+
+167
+00:12:38,758 --> 00:12:39,625
+Obrigado.
+
+168
+00:12:43,996 --> 00:12:47,266
+(música suave e reflexiva)
+
+169
+00:12:54,306 --> 00:12:55,708
+(ruído de máquinas)
+
+170
+00:12:55,708 --> 00:12:58,944
+(música suave e reflexiva)
+
+171
+00:13:01,080 --> 00:13:04,650
+(música suave e tensa)
+
+172
+00:13:12,391 --> 00:13:13,259
+Chefe.
+
+173
+00:13:14,860 --> 00:13:16,862
+Chefe? Chefe!
+
+174
+00:13:18,497 --> 00:13:20,299
+Você ainda está disponível
+para as dez horas?
+
+175
+00:13:20,299 --> 00:13:21,333
+Sim.
+
+176
+00:13:24,470 --> 00:13:26,472
+Correio e contratos.
+
+177
+00:13:27,439 --> 00:13:29,642
+Vieram do governo
+e parecem importantes.
+
+178
+00:13:34,046 --> 00:13:34,947
+Ok.
+
+179
+00:13:37,683 --> 00:13:40,119
+(clique de caneta)
+
+180
+00:13:40,953 --> 00:13:42,321
+- Tudo bem?
+- Obrigado.
+
+181
+00:13:44,456 --> 00:13:45,591
+Está tudo bem com você?
+
+182
+00:13:45,591 --> 00:13:46,659
+Sim.
+
+183
+00:13:47,426 --> 00:13:48,327
+Tem certeza?
+
+184
+00:13:49,295 --> 00:13:50,196
+Sim.
+
+185
+00:13:51,197 --> 00:13:52,798
+Certo. Obrigado.
+
+186
+00:13:53,365 --> 00:13:54,300
+Obrigado, Rich.
+
+187
+00:13:59,305 --> 00:14:00,906
+(porta bate)
+
+188
+00:14:00,906 --> 00:14:04,310
+(música suave e tensa)
+
+189
+00:14:08,247 --> 00:14:10,883
+(música estranha)
+
+190
+00:14:13,853 --> 00:14:14,920
+Droga.
+
+191
+00:14:14,920 --> 00:14:17,890
+(música suave e tensa)
+
+192
+00:14:17,890 --> 00:14:21,794
+(música tensa e ameaçadora)
+
+193
+00:14:26,732 --> 00:14:27,933
+(suspiro)
+
+194
+00:14:28,500 --> 00:14:33,239
+(música tensa e ameaçadora continua)
+
+195
+00:14:36,508 --> 00:14:37,710
+(suspiro)
+
+196
+00:14:39,211 --> 00:14:43,949
+(música tensa e ameaçadora continua)
+
+197
+00:14:52,091 --> 00:14:54,593
+(música tensa e ameaçadora continua)
+
+198
+00:14:54,593 --> 00:14:58,564
+(música estranha e tensa)
+
+199
+00:14:58,564 --> 00:14:59,932
+(Tom ofegante)
+
+200
+00:14:59,932 --> 00:15:02,401
+(som de água borbulhando)
+
+201
+00:15:02,401 --> 00:15:07,406
+- (ofegante)
+- (música tensa)
+
+202
+00:15:07,940 --> 00:15:11,744
+(música tensa)
+
+203
+00:15:11,744 --> 00:15:14,914
+(música tensa)
+
+204
+00:15:15,981 --> 00:15:20,552
+(música tensa)
+
+205
+00:15:20,552 --> 00:15:25,124
+- (música tensa)
+- (respiração ofegante)
+
+206
+00:15:30,562 --> 00:15:34,133
+(música suave e tensa)
+
+207
+00:15:34,133 --> 00:15:36,802
+(música sinistra)
+
+208
+00:15:41,273 --> 00:15:44,977
+(música suave e apreensiva)
+
+209
+00:15:44,977 --> 00:15:48,580
+(motor de carro roncando)
+
+210
+00:15:48,580 --> 00:15:51,817
+(música suave e nostálgica)
+
+211
+00:16:00,125 --> 00:16:04,196
+(música suave e nostálgica continua)
+
+212
+00:16:06,832 --> 00:16:10,002
+(motor de carro roncando)
+
+213
+00:16:14,940 --> 00:16:16,775
+(música suave e nostálgica continua)
+
+214
+00:16:16,775 --> 00:16:19,345
+(som de pássaros cantando)
+
+215
+00:16:20,212 --> 00:16:24,116
+(música suave e nostálgica continua)
+
+216
+00:16:24,116 --> 00:16:26,852
+(som de pássaros piando)
+
+217
+00:16:31,323 --> 00:16:32,591
+(porta do carro bate)
+
+218
+00:16:32,591 --> 00:16:34,059
+(som de pássaros cantando)
+
+219
+00:16:34,059 --> 00:16:38,163
+(música suave e nostálgica continua)
+
+220
+00:16:43,869 --> 00:16:45,637
+(som de pássaros piando)
+
+221
+00:16:45,637 --> 00:16:48,240
+(passos leves)
+
+222
+00:16:48,240 --> 00:16:51,677
+(música suave e melancólica)
+
+223
+00:16:51,677 --> 00:16:56,682
+- (pássaros cantando)
+- (pássaros piando)
+
+224
+00:17:00,419 --> 00:17:05,424
+- (passos pesados)
+- (vento soprando)
+
+225
+00:17:12,865 --> 00:17:16,635
+(música suave e ameaçadora)
+
+226
+00:17:25,077 --> 00:17:29,248
+(música suave e ameaçadora continua)
+
+227
+00:17:37,122 --> 00:17:42,127
+- (música tensa)
+- (pássaros cantando)
+
+228
+00:17:45,030 --> 00:17:48,767
+(música tensa continua)
+
+229
+00:17:49,935 --> 00:17:55,240
+- (fechadura destrancada)
+- (música tensa)
+
+230
+00:17:55,240 --> 00:17:56,608
+(porta bate)
+
+231
+00:17:56,608 --> 00:18:00,779
+(música tensa e ameaçadora)
+
+232
+00:18:09,121 --> 00:18:13,792
+(música tensa e ameaçadora continua)
+
+233
+00:18:15,461 --> 00:18:16,562
+(som de vidro tilintando)
+
+234
+00:18:18,697 --> 00:18:23,635
+- (garrafa bate)
+- (música solene e tensa)
+
+235
+00:18:32,044 --> 00:18:35,948
+(música solene e tensa continua)
+
+236
+00:18:38,717 --> 00:18:39,618
+(moldura bate)
+
+237
+00:18:44,590 --> 00:18:48,260
+(música ameaçadora)
+
+238
+00:18:56,535 --> 00:19:00,806
+(música ameaçadora continua)
+
+239
+00:19:09,181 --> 00:19:13,452
+(música ameaçadora continua)
+
+240
+00:19:17,356 --> 00:19:19,224
+(música tensa)
+
+241
+00:19:19,224 --> 00:19:21,160
+(som de unha arranhando)
+
+242
+00:19:22,528 --> 00:19:26,298
+(música tensa e suave continua)
+
+243
+00:19:34,806 --> 00:19:37,376
+- (madeira range)
+- (porta destranca)
+
+244
+00:19:37,376 --> 00:19:38,777
+(música tensa e ameaçadora)
+
+245
+00:19:38,777 --> 00:19:41,180
+(porta bate)
+
+246
+00:19:42,347 --> 00:19:45,484
+(pássaros cantando)
+
+247
+00:19:45,484 --> 00:19:49,721
+(música tensa e ameaçadora continua)
+
+248
+00:19:50,889 --> 00:19:53,725
+(pássaros cantando)
+
+249
+00:19:53,725 --> 00:19:57,396
+(música tensa e ameaçadora continua)
+
+250
+00:19:57,396 --> 00:20:01,567
+(música sinistra e suspense)
+
+251
+00:20:01,567 --> 00:20:05,204
+(música tensa e ameaçadora)
+
+252
+00:20:05,204 --> 00:20:08,040
+(ondas batendo)
+
+253
+00:20:10,142 --> 00:20:12,744
+(música tensa e ameaçadora continua)
+
+254
+00:20:12,744 --> 00:20:15,447
+(rugido de criatura)
+
+255
+00:20:15,447 --> 00:20:19,184
+(música tensa e ameaçadora continua)
+
+256
+00:20:19,184 --> 00:20:22,087
+(vocalista murmurando)
+
+257
+00:20:23,155 --> 00:20:26,058
+(rugido de criatura)
+
+258
+00:20:27,359 --> 00:20:30,195
+- (vocalista murmurando)
+- (ondas batendo)
+
+259
+00:20:30,195 --> 00:20:33,232
+(música tensa e ameaçadora continua)
+
+260
+00:20:33,232 --> 00:20:34,700
+(porta destranca e range)
+
+261
+00:20:34,700 --> 00:20:35,934
+(garrafa tilinta)
+
+262
+00:20:37,836 --> 00:20:39,037
+(porta bate)
+
+263
+00:20:39,037 --> 00:20:42,841
+(música suave e apreensiva)
+
+264
+00:20:43,609 --> 00:20:44,876
+(tampinha chocalha)
+
+265
+00:20:44,876 --> 00:20:47,479
+(música suave e apreensiva continua)
+
+266
+00:20:47,479 --> 00:20:50,015
+(latido de cachorro)
+
+267
+00:20:51,250 --> 00:20:52,251
+(garrafa bate)
+
+268
+00:20:54,753 --> 00:20:57,022
+(música suave e apreensiva continua)
+
+269
+00:20:57,022 --> 00:20:58,123
+(suspiros)
+
+270
+00:20:58,123 --> 00:21:03,562
+(música suave e apreensiva continua)
+
+271
+00:21:06,298 --> 00:21:07,299
+(som de vidro batendo)
+
+272
+00:21:08,634 --> 00:21:09,735
+(suspiro)
+
+273
+00:21:09,735 --> 00:21:14,640
+(música suave e tensa continua)
+
+274
+00:21:22,247 --> 00:21:24,249
+- (tosse)
+- (som de vidro batendo)
+
+275
+00:21:24,816 --> 00:21:25,951
+(expiração forte)
+
+276
+00:21:26,785 --> 00:21:29,821
+(música de suspense)
+
+277
+00:21:29,821 --> 00:21:31,256
+(som de grunhido de criatura)
+
+278
+00:21:31,256 --> 00:21:35,093
+(música de suspense continua)
+
+279
+00:21:38,330 --> 00:21:40,132
+(fechadura destrancada)
+
+280
+00:21:40,132 --> 00:21:43,135
+(barulho de trânsito)
+
+281
+00:21:46,638 --> 00:21:47,673
+(porta bate com força)
+
+282
+00:21:52,644 --> 00:21:53,512
+Mark?
+
+283
+00:21:54,780 --> 00:21:56,615
+(passos rápidos)
+
+284
+00:21:56,615 --> 00:21:57,616
+(interruptor sendo acionado)
+
+285
+00:22:01,820 --> 00:22:02,688
+Mark?
+
+286
+00:22:03,555 --> 00:22:06,558
+(música animada e suave)
+
+287
+00:22:07,559 --> 00:22:08,460
+Mark!
+
+288
+00:22:11,563 --> 00:22:14,199
+E daí se tem cupins?
+Eu não ligo, Carlos.
+
+289
+00:22:14,199 --> 00:22:16,668
+Só (grunhido) façam colocar
+os novos pisos, ok?
+
+290
+00:22:16,668 --> 00:22:19,204
+Preciso que essa casa, esse buraco
+financeiro, vá para o mercado ontem mesmo.
+
+291
+00:22:19,705 --> 00:22:20,872
+(Mark grunhe)
+
+292
+00:22:20,872 --> 00:22:22,374
+♪ Não tenha medo ♪
+
+293
+00:22:22,374 --> 00:22:23,475
+(música animada e suave)
+
+294
+00:22:23,475 --> 00:22:24,743
+[Mark] Tudo bem.
+
+295
+00:22:25,477 --> 00:22:26,545
+(Mark grunhe)
+
+296
+00:22:26,545 --> 00:22:27,713
+♪ Quando eu preciso ♪
+
+297
+00:22:27,713 --> 00:22:29,314
+- Ok, o que vem a seguir?
+- (porta bate com força)
+
+298
+00:22:29,314 --> 00:22:30,182
+Estamos bem?
+
+299
+00:22:31,183 --> 00:22:33,352
+O porão? Tá brincando?
+
+300
+00:22:35,754 --> 00:22:37,155
+Amor, se eu pudesse só...?
+
+301
+00:22:38,890 --> 00:22:41,727
+Não, você trabalha para mim, Carlos.
+Entendido?
+
+302
+00:22:41,727 --> 00:22:44,129
+Eu te pago, você paga
+eles, e eles aprovam a construção.
+
+303
+00:22:44,863 --> 00:22:47,499
+Você entende isso, né?
+Entendeu?
+
+304
+00:22:47,499 --> 00:22:48,500
+Amor?
+
+305
+00:22:48,500 --> 00:22:50,335
+- [Mark] Ah!
+- Amor, eu realmente preciso que você...
+
+306
+00:22:50,335 --> 00:22:51,236
+Ah!
+
+307
+00:22:51,870 --> 00:22:53,138
+Desculpe por isso.
+
+308
+00:22:53,138 --> 00:22:54,740
+O que era...
+O que você estava dizendo?
+
+309
+00:22:55,907 --> 00:22:57,509
+- Ah.
+- (porta bate)
+
+310
+00:22:57,509 --> 00:22:58,610
+Que ótimo, droga.
+
+311
+00:22:59,144 --> 00:23:00,178
+O quê?
+
+312
+00:23:00,912 --> 00:23:02,214
+Não, não você.
+
+313
+00:23:02,781 --> 00:23:04,883
+Simplesmente... faça acontecer.
+
+314
+00:23:04,883 --> 00:23:06,685
+Ok. Tudo bem.
+
+315
+00:23:06,685 --> 00:23:07,786
+(música animada)
+
+316
+00:23:07,786 --> 00:23:09,187
+♪ Mais do que você imagina ♪
+
+317
+00:23:09,187 --> 00:23:10,555
+♪ Segredo ♪
+
+318
+00:23:10,555 --> 00:23:11,723
+Querido?
+
+319
+00:23:11,723 --> 00:23:12,891
+Droga.
+
+320
+00:23:13,425 --> 00:23:15,460
+♪ Sinto o fogo ♪
+
+321
+00:23:15,460 --> 00:23:17,796
+- (porta bate)
+- Você está bem? E me desculpe.
+
+322
+00:23:17,796 --> 00:23:19,598
+(risada)
+Os empreiteiros estão me dando trabalho
+
+323
+00:23:19,598 --> 00:23:21,767
+em cada detalhe dessa reforma.
+
+324
+00:23:21,767 --> 00:23:23,568
+Talvez eu precise contratar um advogado
+para essa situação.
+
+325
+00:23:24,236 --> 00:23:26,738
+O Carlos, (risada)
+ele está me tirando do sério.
+
+326
+00:23:26,738 --> 00:23:28,874
+Eu vou ter um aneurisma, droga.
+
+327
+00:23:28,874 --> 00:23:30,876
+(gemido) Ele está agindo como
+se estivesse se afogando.
+
+328
+00:23:32,177 --> 00:23:33,245
+Jess?
+
+329
+00:23:34,045 --> 00:23:35,280
+Isso é por minha causa?
+
+330
+00:23:35,280 --> 00:23:36,581
+Me desculpe, eu...
+
+331
+00:23:37,082 --> 00:23:39,418
+Eu não queria, sabe... eu--
+
+332
+00:23:39,418 --> 00:23:41,353
+Nem tudo é sobre você,
+Mark.
+
+333
+00:23:41,353 --> 00:23:44,623
+(barulho do trânsito)
+
+334
+00:23:45,957 --> 00:23:47,125
+[Jess] Olha, foi só...
+
+335
+00:23:47,626 --> 00:23:49,361
+um dia intenso no trabalho.
+
+336
+00:23:50,395 --> 00:23:51,263
+[Mark] Como assim?
+
+337
+00:23:55,367 --> 00:23:56,435
+Mani.
+
+338
+00:23:56,935 --> 00:23:58,970
+Aquele cara.
+O que aconteceu?
+
+339
+00:24:00,672 --> 00:24:02,073
+Ele me encarou de perto.
+
+340
+00:24:03,408 --> 00:24:05,644
+Eu fico preocupada toda vez
+que você trabalha com esse cara.
+
+341
+00:24:05,644 --> 00:24:07,379
+Droga, isso me assusta.
+
+342
+00:24:07,946 --> 00:24:10,315
+Eu estava tentando criar
+uma conexão com ele,
+
+343
+00:24:11,650 --> 00:24:13,952
+e eu relaxei, contei sobre a mãe.
+
+344
+00:24:14,986 --> 00:24:16,288
+Não, isso não é da sua conta.
+
+345
+00:24:16,288 --> 00:24:17,489
+Não, a culpa não é sua.
+
+346
+00:24:17,489 --> 00:24:19,324
+A responsabilidade é dele, ok?
+
+347
+00:24:20,625 --> 00:24:22,260
+Você não pode controlar tudo.
+
+348
+00:24:23,628 --> 00:24:26,231
+Ok?
+Esse cara é uma loucura.
+
+349
+00:24:28,099 --> 00:24:30,335
+(suspira) Eu preciso ser melhor.
+
+350
+00:24:30,335 --> 00:24:32,671
+Que se dane ele. Ok? (risada)
+
+351
+00:24:33,605 --> 00:24:37,242
+(suspira) Você trabalhou tanto
+
+352
+00:24:37,242 --> 00:24:39,611
+para superar tanta coisa
+na sua vida.
+
+353
+00:24:41,513 --> 00:24:43,849
+(suspira) Eu sei que você quer
+ajudar todo mundo que precisa,
+
+354
+00:24:43,849 --> 00:24:46,284
+mas... confia em mim...
+
+355
+00:24:48,820 --> 00:24:50,856
+algumas pessoas
+não merecem isso.
+
+356
+00:24:51,623 --> 00:24:52,824
+[Jess] Não diga isso.
+
+357
+00:24:53,358 --> 00:24:55,560
+Então, larga! Olha, trabalha com crianças.
+
+358
+00:24:55,560 --> 00:24:57,362
+Saia daquele lugar
+antes que algo aconteça.
+
+359
+00:24:57,362 --> 00:24:59,831
+Antes que o Mani perca
+o controle e faça alguma coisa--
+
+360
+00:24:59,831 --> 00:25:01,466
+(batidas na porta)
+
+361
+00:25:01,466 --> 00:25:03,034
+(suspira) Quem é?
+
+362
+00:25:03,535 --> 00:25:04,703
+- (batidas de dedos nas unhas)
+- Só...
+
+363
+00:25:04,703 --> 00:25:06,371
+Eu perguntei, quem é?
+
+364
+00:25:06,872 --> 00:25:08,640
+Amor, não precisa gritar.
+
+365
+00:25:09,641 --> 00:25:11,810
+- (batidas de dedos nas unhas)
+- (Mark suspira)
+
+366
+00:25:11,810 --> 00:25:12,978
+(clique do interruptor)
+
+367
+00:25:12,978 --> 00:25:14,980
+- (a porta range e abre)
+- (passos)
+
+368
+00:25:14,980 --> 00:25:16,748
+(ofega) Meu Deus, Kathy.
+
+369
+00:25:16,748 --> 00:25:18,383
+É minha maldita irmã.
+
+370
+00:25:18,383 --> 00:25:20,185
+Ah! Deixe-a entrar.
+
+371
+00:25:20,185 --> 00:25:21,686
+(Mark geme)
+
+372
+00:25:21,686 --> 00:25:23,522
+Jesus Cristo,
+você está péssima.
+
+373
+00:25:24,055 --> 00:25:24,990
+Está bêbada?
+
+374
+00:25:25,657 --> 00:25:26,525
+Talvez.
+
+375
+00:25:27,659 --> 00:25:28,860
+- (Mark suspira)
+- Sabe o quê?
+
+376
+00:25:28,860 --> 00:25:30,328
+- Não me arrependo disso.
+- É.
+
+377
+00:25:30,829 --> 00:25:31,897
+Oi, Kathy, tudo bem?
+
+378
+00:25:31,897 --> 00:25:33,565
+- (a porta bate)
+- Oi.
+
+379
+00:25:33,565 --> 00:25:35,500
+- (Mark suspira)
+- Pode pegar um pouco de água para nós?
+
+380
+00:25:35,500 --> 00:25:37,569
+Claro. O que você quiser.
+
+381
+00:25:37,569 --> 00:25:40,238
+Considerando a noite que eu tive,
+estou preferindo uísque.
+
+382
+00:25:40,238 --> 00:25:42,908
+Ei! O que está acontecendo?
+
+383
+00:25:42,908 --> 00:25:44,075
+(Kathy suspira)
+
+384
+00:25:46,945 --> 00:25:47,946
+Eu preciso da sua ajuda.
+
+385
+00:25:49,147 --> 00:25:50,015
+Ajuda com o quê?
+
+386
+00:25:51,917 --> 00:25:52,784
+Com o Tom.
+
+387
+00:25:54,052 --> 00:25:54,920
+Ele está bem?
+
+388
+00:25:55,587 --> 00:25:56,588
+(suspira)
+
+389
+00:25:57,556 --> 00:25:59,524
+Não tenho notícias dele
+há mais de uma semana.
+
+390
+00:26:00,759 --> 00:26:04,162
+Ele parou de responder às minhas ligações.
+
+391
+00:26:04,729 --> 00:26:06,598
+Ele não responde às minhas mensagens.
+
+392
+00:26:06,598 --> 00:26:08,700
+E, tipo, o trabalho dele continua me ligando
+
+393
+00:26:08,700 --> 00:26:10,902
+com um monte de besteiras
+que eu não entendo.
+
+394
+00:26:11,503 --> 00:26:14,039
+Aquele idiota egoísta.
+
+395
+00:26:14,039 --> 00:26:16,942
+E aí, tipo, eu tentei
+comprar um presente para minha amiga,
+
+396
+00:26:16,942 --> 00:26:19,544
+e todos os meus cartões de
+crédito foram recusados.
+
+397
+00:26:20,178 --> 00:26:22,080
+Eu estou, tipo,
+não sei o que fazer,
+
+398
+00:26:22,080 --> 00:26:23,648
+e por que isso
+acontece comigo sempre?
+
+399
+00:26:24,950 --> 00:26:27,886
+Toma, bebe isso.
+
+400
+00:26:27,886 --> 00:26:29,788
+Você acabou de me dar água em uma caneca?
+
+401
+00:26:29,788 --> 00:26:30,922
+- Sim.
+- Ah, não.
+
+402
+00:26:30,922 --> 00:26:32,257
+(Jess ri)
+
+403
+00:26:33,058 --> 00:26:34,960
+(suspira) E agora vamos
+respirar fundo.
+
+404
+00:26:34,960 --> 00:26:38,296
+Então, apenas expire. (expira profundamente)
+
+405
+00:26:38,296 --> 00:26:39,464
+(risada)
+
+406
+00:26:39,464 --> 00:26:40,599
+E inspire.
+
+407
+00:26:41,433 --> 00:26:42,801
+(Kathy faz um barulhinho)
+
+408
+00:26:42,801 --> 00:26:44,836
+- (risada)
+- (Jess expira profundamente)
+
+409
+00:26:44,836 --> 00:26:46,137
+Ok, agora se acalma.
+
+410
+00:26:46,137 --> 00:26:47,672
+- (Kathy geme)
+- Comece de novo.
+
+411
+00:26:48,773 --> 00:26:49,741
+Onde está Tom?
+
+412
+00:26:51,476 --> 00:26:52,744
+(suspiro)
+
+413
+00:26:53,979 --> 00:26:55,313
+Ele está na casa perto do lago.
+
+414
+00:26:58,650 --> 00:27:00,385
+Eu nunca deveria ter
+deixado ele ir para lá.
+
+415
+00:27:03,822 --> 00:27:06,224
+[Tom] (mensagem de voz) Eu te falei
+para parar, Kathy.
+
+416
+00:27:06,224 --> 00:27:08,159
+Você consegue me ouvir?
+
+417
+00:27:08,159 --> 00:27:09,461
+Você sabe que eu estava certa.
+
+418
+00:27:09,995 --> 00:27:13,331
+Meu pai também sabe
+agora. O lago é real.
+
+419
+00:27:13,331 --> 00:27:14,599
+(Kathy chora)
+
+420
+00:27:14,599 --> 00:27:16,668
+[Tom] Eu não sei
+quanto tempo nos resta.
+
+421
+00:27:16,668 --> 00:27:17,936
+Eu simplesmente não sei.
+
+422
+00:27:17,936 --> 00:27:20,171
+Esqueça que eu existo!
+Fique bem longe daqui!
+
+423
+00:27:20,171 --> 00:27:22,407
+- Fique longe!
+- (música solene)
+
+424
+00:27:22,407 --> 00:27:24,676
+- (Kathy chora)
+- Que idiota.
+
+425
+00:27:24,676 --> 00:27:26,244
+(choro) Mas ele é meu idiota.
+
+426
+00:27:27,312 --> 00:27:28,513
+Eu vou perdê-lo.
+
+427
+00:27:29,848 --> 00:27:31,282
+Quer dizer, as coisas estavam...
+
+428
+00:27:32,350 --> 00:27:34,319
+estranhas, eu acho.
+
+429
+00:27:34,953 --> 00:27:37,422
+- (música solene)
+- (Kathy soluça)
+
+430
+00:27:37,422 --> 00:27:38,490
+Talvez ele soubesse...
+
+431
+00:27:40,325 --> 00:27:43,528
+(ofegante) Oh meu Deus, ele
+realmente vai me deixar.
+
+432
+00:27:44,596 --> 00:27:49,534
+Ele vai me deixar. (soluçando)
+
+433
+00:27:49,534 --> 00:27:52,137
+(música solene)
+
+434
+00:27:54,606 --> 00:27:56,041
+Ele precisa de nós.
+
+435
+00:27:56,041 --> 00:27:58,209
+- (Kathy chora)
+- Tudo bem?
+
+436
+00:27:58,209 --> 00:28:00,378
+- Tudo bem.
+- Então vamos lá
+
+437
+00:28:01,312 --> 00:28:02,647
+e vamos ajudá-lo.
+
+438
+00:28:02,647 --> 00:28:04,082
+(choro) Sério?
+
+439
+00:28:04,983 --> 00:28:06,184
+Você faria isso por mim?
+
+440
+00:28:06,718 --> 00:28:07,986
+É o que eu faço.
+
+441
+00:28:08,653 --> 00:28:09,721
+Ah!
+
+442
+00:28:10,288 --> 00:28:12,190
+- Sim.
+- Obrigada.
+
+443
+00:28:12,691 --> 00:28:14,993
+- (Kathy chora)
+- Claro.
+
+444
+00:28:14,993 --> 00:28:16,528
+(respiração forte)
+
+445
+00:28:17,295 --> 00:28:18,296
+Eu preciso ir ao banheiro.
+
+446
+00:28:19,464 --> 00:28:22,534
+(gaivotas grasnando)
+
+447
+00:28:23,768 --> 00:28:28,306
+(música tensa e suave)
+
+448
+00:28:28,306 --> 00:28:29,908
+- (algo bate)
+- (madeira tilintando)
+
+449
+00:28:30,675 --> 00:28:32,510
+- (pássaros cantando)
+- (fogo crepitando)
+
+450
+00:28:32,510 --> 00:28:34,779
+- (madeira batendo)
+- (ondas quebrando)
+
+451
+00:28:34,779 --> 00:28:38,049
+(gaivotas grasnando)
+
+452
+00:28:38,049 --> 00:28:41,252
+(som de machado batendo)
+
+453
+00:28:41,252 --> 00:28:45,323
+(vento uivando)
+
+454
+00:28:52,864 --> 00:28:57,869
+- (objetos caindo)
+- (música solene e suave)
+
+455
+00:29:03,441 --> 00:29:08,446
+- (lixeira bate)
+- (música solene e suave continua)
+
+456
+00:29:15,553 --> 00:29:17,422
+(engasgos e suspiros)
+
+457
+00:29:19,390 --> 00:29:24,395
+- (música tensa e suave)
+- (garrafas tilintando)
+
+458
+00:29:25,096 --> 00:29:28,099
+(música solene e suave)
+
+459
+00:29:37,575 --> 00:29:41,479
+- (cabides tilintando)
+- (música solene e suave continua)
+
+460
+00:29:41,479 --> 00:29:46,484
+- (porta rangendo)
+- (música tensa)
+
+461
+00:29:53,992 --> 00:29:56,094
+(música ameaçadora)
+
+462
+00:29:56,094 --> 00:29:59,497
+(música de suspense)
+
+463
+00:30:04,269 --> 00:30:06,838
+(música solene)
+
+464
+00:30:08,106 --> 00:30:11,176
+(gaivotas grasnando)
+
+465
+00:30:12,877 --> 00:30:13,778
+Uau.
+
+466
+00:30:15,847 --> 00:30:18,850
+(gaivotas grasnando)
+
+467
+00:30:18,850 --> 00:30:23,121
+(música de suspense continua)
+
+468
+00:30:25,190 --> 00:30:26,658
+Mãe, olha o que eu encontrei.
+
+469
+00:30:28,059 --> 00:30:29,027
+Mãe?
+
+470
+00:30:31,362 --> 00:30:32,463
+Mãe?
+
+471
+00:30:33,131 --> 00:30:35,700
+(música sinistra)
+
+472
+00:30:35,700 --> 00:30:37,001
+Mãe, você está bem?
+
+473
+00:30:37,802 --> 00:30:40,004
+(música sinistra)
+
+474
+00:30:40,772 --> 00:30:41,873
+(tampa se abrindo)
+
+475
+00:30:41,873 --> 00:30:43,675
+- Pai!
+- Não!
+
+476
+00:30:44,976 --> 00:30:48,146
+- Não. Eu estou bem.
+- (música tensa)
+
+477
+00:30:48,146 --> 00:30:49,881
+- (música ameaçadora)
+- Estou bem.
+
+478
+00:30:52,016 --> 00:30:55,086
+(suspiros)
+Eu preciso ir para o lago.
+
+479
+00:30:55,887 --> 00:30:57,455
+Você consegue ouvir?
+
+480
+00:30:57,455 --> 00:30:59,190
+(tampa se abrindo)
+
+481
+00:30:59,190 --> 00:31:02,327
+Preciso chegar mais perto!
+
+482
+00:31:02,327 --> 00:31:04,362
+- Pai!
+- (Barbara engasga)
+
+483
+00:31:04,362 --> 00:31:06,798
+- (Barbara cai)
+- Mãe, não!
+
+484
+00:31:06,798 --> 00:31:08,333
+- [Tom jovem] Para!
+- Tommy!
+
+485
+00:31:08,333 --> 00:31:09,334
+(Barbara gritando)
+
+486
+00:31:09,334 --> 00:31:10,702
+- [Tom jovem] Mãe!
+- Tommy?
+
+487
+00:31:10,702 --> 00:31:12,070
+[Tom] Pai! Pai!
+
+488
+00:31:12,070 --> 00:31:13,538
+[Elliot] Tommy! Tommy!
+
+489
+00:31:13,538 --> 00:31:15,406
+- Mãe!
+- [Elliot] O que você está fazendo?
+
+490
+00:31:15,406 --> 00:31:17,709
+Ela não deveria estar aqui, seu idiota.
+
+491
+00:31:17,709 --> 00:31:18,810
+Vem cá. Vem cá!
+
+492
+00:31:18,810 --> 00:31:19,911
+Amor, amor, olha para mim.
+
+493
+00:31:19,911 --> 00:31:21,579
+Amor, olha para mim.
+Só olha para mim.
+
+494
+00:31:21,579 --> 00:31:22,881
+Vamos lá. Vamos lá.
+
+495
+00:31:22,881 --> 00:31:24,482
+Amor, shhh, shhh, respira,
+respira!
+
+496
+00:31:24,482 --> 00:31:25,917
+- (Barbara exclama)
+- Vem cá, amor,
+
+497
+00:31:25,917 --> 00:31:26,885
+você está me assustando.
+
+498
+00:31:26,885 --> 00:31:27,852
+Vem cá.
+
+499
+00:31:27,852 --> 00:31:29,053
+Para, começa a olhar para mim.
+
+500
+00:31:29,053 --> 00:31:30,588
+Abra os olhos.
+Abre esses seus malditos olhos!
+
+501
+00:31:30,588 --> 00:31:32,724
+- Para com isso agora!
+- (música tensa)
+
+502
+00:31:32,724 --> 00:31:33,825
+Você só precisa dos seus remédios.
+
+503
+00:31:33,825 --> 00:31:35,093
+Você só precisa dos seus remédios, amor.
+
+504
+00:31:35,093 --> 00:31:36,294
+Eu vou pegar os seus remédios.
+
+505
+00:31:36,294 --> 00:31:37,962
+Fique de olho nela.
+Não deixe ela sair!
+
+506
+00:31:37,962 --> 00:31:39,030
+(música tensa)
+
+507
+00:31:39,030 --> 00:31:41,532
+[Tom jovem] (choramingando) Mãe! Mãe!
+
+508
+00:31:41,532 --> 00:31:43,234
+Acorda! Por favor!
+
+509
+00:31:43,234 --> 00:31:44,736
+(pálpebra se move)
+
+510
+00:31:44,736 --> 00:31:47,438
+- (Tom ofegante)
+- (música dramática)
+
+511
+00:31:47,438 --> 00:31:49,540
+(Tom ofegante)
+
+512
+00:31:49,540 --> 00:31:51,843
+- (ondas quebrando)
+- (música solene)
+
+513
+00:31:51,843 --> 00:31:53,611
+(criatura roncando)
+
+514
+00:31:53,611 --> 00:31:56,681
+(música de suspense)
+
+515
+00:32:04,389 --> 00:32:05,690
+(pálpebra se abrindo)
+
+516
+00:32:05,690 --> 00:32:07,292
+- [Barbara] Você consegue ouvir?
+- (suspiros)
+
+517
+00:32:07,292 --> 00:32:10,295
+- (cadeira de rodas rangendo)
+- (música tensa)
+
+518
+00:32:10,295 --> 00:32:11,529
+Eu vou te levar para o lago.
+
+519
+00:32:11,529 --> 00:32:12,897
+Eu vou te levar
+para aquele maldito lago.
+
+520
+00:32:12,897 --> 00:32:14,065
+Você está lá o tempo todo!
+
+521
+00:32:14,065 --> 00:32:15,333
+Você já estava lá!
+
+522
+00:32:15,934 --> 00:32:18,870
+Por favor, vá. (exclama)
+
+523
+00:32:18,870 --> 00:32:20,738
+Vamos, vá ficar com seu Deus,
+mãe.
+
+524
+00:32:20,738 --> 00:32:23,308
+Você sempre esteve...,
+você sempre esteve lá.
+
+525
+00:32:23,308 --> 00:32:24,642
+- (música tensa)
+- (Tom geme)
+
+526
+00:32:24,642 --> 00:32:26,311
+- (suspiros) Merda!
+- (água espirrando)
+
+527
+00:32:26,311 --> 00:32:29,147
+- (gritos)
+- (criatura roncando)
+
+528
+00:32:29,147 --> 00:32:31,082
+[Tom jovem] Mãe! Mãe!
+
+529
+00:32:31,082 --> 00:32:34,252
+- Não!
+- (música sinistra)
+
+530
+00:32:41,426 --> 00:32:44,495
+(música solene e de suspense)
+
+531
+00:32:44,495 --> 00:32:47,265
+(pássaro gritando)
+
+532
+00:32:49,968 --> 00:32:54,105
+(música solene e de suspense
+continua)
+
+533
+00:32:54,105 --> 00:32:59,110
+- (vento soprando)
+- (pássaros cantando)
+
+534
+00:33:01,112 --> 00:33:04,215
+(carro passando)
+
+535
+00:33:04,215 --> 00:33:06,751
+[Jess] Meu Deus, é realmente
+lindo aqui.
+
+536
+00:33:07,352 --> 00:33:08,286
+Não é mesmo, Mark?
+
+537
+00:33:09,854 --> 00:33:11,489
+- Mark.
+- O que foi isso?
+
+538
+00:33:11,489 --> 00:33:12,790
+Sabe, eu estava dizendo
+
+539
+00:33:12,790 --> 00:33:14,459
+que as coisas vão ficar ótimas,
+
+540
+00:33:14,459 --> 00:33:17,362
+e assim que a gente
+resolver a questão do Tom,
+
+541
+00:33:17,362 --> 00:33:20,231
+Hum, vocês dois podem preparar o jantar
+para nós.
+
+542
+00:33:20,231 --> 00:33:21,866
+Podem fazer massagem nos nossos pés.
+
+543
+00:33:21,866 --> 00:33:23,401
+(risada) Amém a isso.
+
+544
+00:33:23,401 --> 00:33:24,469
+É, totalmente.
+
+545
+00:33:24,469 --> 00:33:26,504
+(Jess e Kathy riem)
+
+546
+00:33:27,205 --> 00:33:28,239
+Uau, o que eu perdi?
+
+547
+00:33:28,239 --> 00:33:30,475
+Sabe,
+você deveria guardar isso,
+
+548
+00:33:30,475 --> 00:33:32,243
+colocar no mudo,
+apreciar a paisagem.
+
+549
+00:33:32,243 --> 00:33:33,878
+Ah, por que você está me irritando, hein?
+
+550
+00:33:33,878 --> 00:33:36,314
+- Certo.
+- Pelo menos eu não estou dirigindo.
+
+551
+00:33:36,314 --> 00:33:37,949
+Ei, preste atenção na estrada, Kathy.
+
+552
+00:33:37,949 --> 00:33:39,684
+Ah, tá, legal, história interessante, cara.
+
+553
+00:33:39,684 --> 00:33:41,886
+Quer dizer, ele tem razão.
+Você pode atropelar um veado.
+
+554
+00:33:42,420 --> 00:33:43,521
+Espera, de verdade?
+
+555
+00:33:43,521 --> 00:33:45,156
+Sim, tem vida selvagem por aqui.
+
+556
+00:33:45,156 --> 00:33:46,657
+Nossa, que horror.
+
+557
+00:33:46,657 --> 00:33:48,559
+É, não é uma boa maneira
+de morrer.
+
+558
+00:33:48,559 --> 00:33:50,862
+Além disso, veados? Eles são incríveis.
+
+559
+00:33:50,862 --> 00:33:52,530
+Sim, nós estávamos assistindo
+um documentário sobre eles.
+
+560
+00:33:52,530 --> 00:33:54,365
+Aparentemente, eles são
+admirados em algumas culturas.
+
+561
+00:33:54,365 --> 00:33:56,100
+Ok. Não, não, esquece o Bambi.
+
+562
+00:33:56,100 --> 00:33:58,036
+É mais o carro que
+me preocupa.
+
+563
+00:33:58,036 --> 00:33:59,771
+- (Mark bufa)
+- (som do carro)
+
+564
+00:33:59,771 --> 00:34:01,406
+- (buzina do carro)
+- (pneus cantando)
+
+565
+00:34:01,406 --> 00:34:02,373
+Vai tomar no cu!
+
+566
+00:34:02,373 --> 00:34:04,442
+Esses motoristas daqui
+são os piores.
+
+567
+00:34:05,009 --> 00:34:06,577
+- (Kathy se assusta)
+- Tudo bem,
+
+568
+00:34:06,577 --> 00:34:08,379
+chega disso. (suspira)
+
+569
+00:34:08,379 --> 00:34:10,181
+Por que não colocamos
+alguma música, né?
+
+570
+00:34:10,181 --> 00:34:12,817
+- (música animada)
+- (notificação do celular)
+
+571
+00:34:12,817 --> 00:34:17,121
+♪ Não me importo mais ♪
+♪ Me importo ♪
+
+572
+00:34:17,121 --> 00:34:19,290
+♪ Mais não ♪
+
+573
+00:34:21,692 --> 00:34:25,129
+♪ Não é justo, não ♪
+♪ Justo ♪
+
+574
+00:34:25,129 --> 00:34:27,598
+♪ Já estou quase indo embora ♪
+
+575
+00:34:27,598 --> 00:34:30,201
+(música animada)
+
+576
+00:34:31,102 --> 00:34:36,107
+- (som de pássaros)
+- (música melancólica)
+
+577
+00:34:36,741 --> 00:34:39,911
+(música suave e tocante)
+
+578
+00:34:44,148 --> 00:34:47,318
+(barulho de pneus na estrada)
+
+579
+00:34:50,855 --> 00:34:52,790
+[Mark]
+Droga, perdi o sinal.
+
+580
+00:34:53,491 --> 00:34:54,926
+Sem cobertura.
+
+581
+00:34:54,926 --> 00:34:58,396
+- (música suave e melancólica)
+- (som de pássaros)
+
+582
+00:34:58,396 --> 00:34:59,597
+(Mark suspira)
+
+583
+00:34:59,597 --> 00:35:01,332
+[Kathy] Tudo bem, é a casa do Tom.
+
+584
+00:35:02,166 --> 00:35:03,501
+[Jess] Acho que é aqui.
+
+585
+00:35:04,268 --> 00:35:05,970
+- (porta do carro bate)
+- [Mark] É aqui?
+
+586
+00:35:06,571 --> 00:35:07,738
+[Kathy] Espera um pouco.
+
+587
+00:35:07,738 --> 00:35:10,641
+- (som de pássaros)
+- (pássaros grasnando)
+
+588
+00:35:10,641 --> 00:35:11,976
+(Kathy suspira)
+
+589
+00:35:13,177 --> 00:35:14,645
+Droga.
+
+590
+00:35:14,645 --> 00:35:16,114
+O Tom falou sobre escadas,
+
+591
+00:35:16,114 --> 00:35:17,582
+mas não disse que tinha tantas.
+
+592
+00:35:18,282 --> 00:35:20,184
+- (porta do carro bate)
+- [Mark] O que foi?
+
+593
+00:35:20,184 --> 00:35:21,586
+É só uma escada.
+
+594
+00:35:21,586 --> 00:35:23,488
+Vamos pular o dia de pernas, ou algo assim?
+
+595
+00:35:23,488 --> 00:35:24,822
+Ok, dia de pernas.
+
+596
+00:35:24,822 --> 00:35:28,259
+(música suave e solene)
+
+597
+00:35:28,259 --> 00:35:29,660
+Que droga.
+
+598
+00:35:29,660 --> 00:35:31,896
+(música tensa)
+
+599
+00:35:31,896 --> 00:35:33,464
+- (som de pássaros)
+- (pássaros grasnando)
+
+600
+00:35:33,464 --> 00:35:35,299
+[Mark] Tem certeza
+de que estamos no lugar certo?
+
+601
+00:35:35,299 --> 00:35:36,601
+(som de notificação do celular)
+
+602
+00:35:36,601 --> 00:35:38,269
+Espera, você tem sinal?
+
+603
+00:35:39,437 --> 00:35:40,905
+- [Kathy] Hum...
+- Sem chance.
+
+604
+00:35:40,905 --> 00:35:43,141
+(risada debochada) Eu acabei de perder
+uma consulta no salão
+
+605
+00:35:43,141 --> 00:35:45,309
+e eles estão só querendo que eu pague.
+
+606
+00:35:47,612 --> 00:35:48,946
+Você carrega isso?
+
+607
+00:35:48,946 --> 00:35:49,947
+O quê?
+
+608
+00:35:49,947 --> 00:35:51,949
+A menos que você queira voltar depois
+para pegar.
+
+609
+00:35:51,949 --> 00:35:53,317
+- Não.
+- Hum-hum.
+
+610
+00:35:53,317 --> 00:35:54,785
+- (som de pássaros cantando)
+- (som de corvos)
+
+611
+00:35:54,785 --> 00:35:55,953
+(Mark suspira)
+
+612
+00:35:57,321 --> 00:35:58,322
+(porta do carro bate)
+
+613
+00:35:59,457 --> 00:36:00,791
+Espera.
+
+614
+00:36:00,791 --> 00:36:04,562
+- (som de pássaros cantando)
+- (som de corvos)
+
+615
+00:36:04,562 --> 00:36:05,997
+(metal batendo)
+
+616
+00:36:05,997 --> 00:36:07,231
+(risada)
+
+617
+00:36:07,231 --> 00:36:08,633
+(som de corvos)
+
+618
+00:36:14,772 --> 00:36:16,541
+"85 quilos no máximo."
+
+619
+00:36:17,208 --> 00:36:18,576
+Então, vai aguentar metade do meu peso.
+
+620
+00:36:20,044 --> 00:36:21,946
+(som de corvos)
+
+621
+00:36:21,946 --> 00:36:23,648
+(suspiro)
+Você acha que essa coisa funciona?
+
+622
+00:36:25,816 --> 00:36:27,518
+Só há uma maneira de descobrir.
+
+623
+00:36:28,186 --> 00:36:29,587
+- (tela se movendo rapidamente)
+- (música dramática)
+
+624
+00:36:29,587 --> 00:36:30,788
+(tampa rangendo e estalando)
+
+625
+00:36:30,788 --> 00:36:31,789
+(gerador funcionando)
+
+626
+00:36:31,789 --> 00:36:33,324
+- (som de eletricidade)
+- [Mark] Droga!
+
+627
+00:36:33,324 --> 00:36:34,258
+- Ótimo.
+- (Mark exclama)
+
+628
+00:36:34,258 --> 00:36:35,560
+Você está aqui há apenas um minuto
+
+629
+00:36:35,560 --> 00:36:36,994
+e já está quebrando as coisas.
+
+630
+00:36:36,994 --> 00:36:37,962
+(Mark fala sem parar)
+
+631
+00:36:37,962 --> 00:36:39,864
+- Você fica responsável pelas malas.
+- (som de malas batendo)
+
+632
+00:36:40,831 --> 00:36:42,400
+(Jess e Mark suspiram)
+
+633
+00:36:43,067 --> 00:36:44,168
+Que droga.
+
+634
+00:36:44,168 --> 00:36:45,503
+(sons de pássaros)
+
+635
+00:36:47,705 --> 00:36:50,808
+(alça da mala rangendo)
+
+636
+00:36:51,676 --> 00:36:54,845
+(música suave e melancólica)
+
+637
+00:36:54,845 --> 00:36:56,013
+[Jess] Então...
+
+638
+00:36:57,281 --> 00:36:59,517
+você acha que haveria
+mais casas por aqui?
+
+639
+00:36:59,517 --> 00:37:01,619
+[Kathy] Sim, é
+estranho, sabe? O Tom disse
+
+640
+00:37:01,619 --> 00:37:03,254
+que esta é a única casa
+
+641
+00:37:03,254 --> 00:37:04,922
+que tem aqui, na beira do lago.
+
+642
+00:37:04,922 --> 00:37:06,257
+Acho que ninguém vem para cá.
+
+643
+00:37:06,257 --> 00:37:08,426
+Até fecharam o, hum,
+farol.
+
+644
+00:37:09,160 --> 00:37:11,529
+É uma reserva natural
+ou algo assim?
+
+645
+00:37:11,529 --> 00:37:12,863
+[Mark]
+Sim, provavelmente é por isso
+
+646
+00:37:12,863 --> 00:37:14,865
+que não fizeram nenhum
+desenvolvimento aqui.
+
+647
+00:37:14,865 --> 00:37:16,434
+[Jess]
+Mas e o farol?
+
+648
+00:37:16,434 --> 00:37:19,036
+Ah, GPS, querida,
+funciona na água também.
+
+649
+00:37:19,036 --> 00:37:21,239
+Sabe, ninguém precisa de uma
+lâmpada gigante para mostrar
+
+650
+00:37:21,239 --> 00:37:22,773
+que não deve bater na costa.
+
+651
+00:37:23,441 --> 00:37:24,875
+Droga, estou ferrada.
+
+652
+00:37:25,409 --> 00:37:26,877
+Não tem sinal aqui.
+
+653
+00:37:26,877 --> 00:37:29,447
+Meu Deus, espero que o Tom tenha
+uma internet do caralho
+
+654
+00:37:29,447 --> 00:37:31,315
+naquela casa. (suspira)
+
+655
+00:37:31,315 --> 00:37:32,483
+[Kathy] Ah, é?
+
+656
+00:37:32,483 --> 00:37:34,452
+Para você não ter que, sabe,
+aproveitar nada disso?
+
+657
+00:37:34,452 --> 00:37:36,420
+[Mark] Meu Deus, não começa.
+
+658
+00:37:37,054 --> 00:37:38,756
+Qual é, só estou falando.
+
+659
+00:37:38,756 --> 00:37:40,057
+[Mark] (exclama) Valeu, mãe!
+
+660
+00:37:41,092 --> 00:37:42,193
+Tá, então...
+
+661
+00:37:42,927 --> 00:37:44,895
+O que exatamente aconteceu
+com o pai do Tom?
+
+662
+00:37:46,464 --> 00:37:49,200
+Olha, tudo o que eu sei é que o Tom
+
+663
+00:37:49,200 --> 00:37:50,935
+recebeu um bilhete
+junto com algumas de suas coisas,
+
+664
+00:37:50,935 --> 00:37:53,904
+e ele dizia algo sobre
+
+665
+00:37:53,904 --> 00:37:57,308
+ficar para sempre perto
+do lago, ou algo assim...
+
+666
+00:37:58,309 --> 00:37:59,477
+uma merda dessas.
+
+667
+00:38:00,411 --> 00:38:03,481
+E... foi considerado suicídio.
+
+668
+00:38:03,481 --> 00:38:04,348
+Ele tirou a própria vida?
+
+669
+00:38:05,283 --> 00:38:06,884
+Kathy, isso é meio importante.
+
+670
+00:38:06,884 --> 00:38:08,352
+Quando você ia nos contar?
+
+671
+00:38:08,986 --> 00:38:11,355
+O Tom não queria que ninguém soubesse,
+
+672
+00:38:12,690 --> 00:38:15,092
+e... eles ainda não encontraram o corpo.
+
+673
+00:38:16,294 --> 00:38:17,762
+[Mark] Não é tão estranho assim.
+
+674
+00:38:18,596 --> 00:38:20,097
+Esse lago é praticamente um oceano.
+
+675
+00:38:20,097 --> 00:38:22,433
+Sabe,
+provavelmente ele virou comida
+
+676
+00:38:22,433 --> 00:38:24,268
+para milhares de peixes diferentes.
+
+677
+00:38:24,268 --> 00:38:26,604
+[Kathy]
+Ok, bom, obrigada por isso.
+
+678
+00:38:27,305 --> 00:38:28,506
+(suspira)
+
+679
+00:38:28,506 --> 00:38:29,607
+Escuta...
+
+680
+00:38:31,175 --> 00:38:32,610
+a parte estranha é essa.
+
+681
+00:38:32,610 --> 00:38:34,178
+Ah, a parte estranha, por favor.
+
+682
+00:38:35,513 --> 00:38:39,917
+O Tom agiu como se soubesse do que
+o pai dele estava falando.
+
+683
+00:38:41,519 --> 00:38:43,788
+Ele estava lidando com tudo numa boa, e aí...
+
+684
+00:38:44,855 --> 00:38:46,157
+recebeu aquele bilhete de merda,
+
+685
+00:38:46,157 --> 00:38:48,459
+e aquilo acabou com ele.
+
+686
+00:38:48,993 --> 00:38:53,998
+- (vento soprando)
+- (música suave e comovente)
+
+687
+00:38:55,166 --> 00:38:57,001
+- [Jess] Meu Deus.
+- [Mark] Mal posso esperar
+
+688
+00:38:57,001 --> 00:38:58,102
+por essa viagem.
+
+689
+00:39:00,171 --> 00:39:02,306
+- Ah, droga.
+- [Kathy] Tom?
+
+690
+00:39:02,306 --> 00:39:04,875
+- (Mark ofega)
+- (música suave e comovente)
+
+691
+00:39:04,875 --> 00:39:06,844
+(Mark suspira)
+
+692
+00:39:06,844 --> 00:39:07,978
+(a porta range)
+
+693
+00:39:08,579 --> 00:39:09,680
+[Mark] Sim.
+
+694
+00:39:10,348 --> 00:39:12,817
+- Ah, droga.
+- (folhas farfalhando)
+
+695
+00:39:12,817 --> 00:39:13,851
+(Mark engasga)
+
+696
+00:39:14,418 --> 00:39:17,421
+Nossa, isso parece
+tirado de um filme de terror.
+
+697
+00:39:17,421 --> 00:39:19,156
+Shh, shh, shh...
+
+698
+00:39:20,157 --> 00:39:22,893
+Tom!
+Eu estou aqui com o Mark e a Jess!
+
+699
+00:39:22,893 --> 00:39:25,663
+(música tensa e melancólica)
+
+700
+00:39:25,663 --> 00:39:26,597
+Ele não está aqui.
+
+701
+00:39:26,597 --> 00:39:28,199
+Talvez ele tenha saído?
+
+702
+00:39:28,199 --> 00:39:29,967
+- (música tensa e melancólica)
+- (Kathy engasga)
+
+703
+00:39:29,967 --> 00:39:32,336
+(pássaros cantando)
+
+704
+00:39:32,336 --> 00:39:34,705
+Sem isso? (exclama)
+
+705
+00:39:36,240 --> 00:39:40,010
+- (o celular cai)
+- Meu Deus. (respira fundo)
+
+706
+00:39:40,010 --> 00:39:42,313
+- [Tom] O que vocês estão fazendo aqui?
+- Meu Deus.
+
+707
+00:39:42,313 --> 00:39:44,448
+Meu Deus, meu amor,
+eu estava tão preocupado.
+
+708
+00:39:44,448 --> 00:39:47,685
+Espera, você esteve no lago?
+Você deve estar congelando.
+
+709
+00:39:47,685 --> 00:39:49,086
+Por que vocês estão todos aqui?
+
+710
+00:39:49,086 --> 00:39:50,855
+[Kathy]
+Por que você está sendo tão rude?
+
+711
+00:39:50,855 --> 00:39:53,257
+Eu te disse para ficar longe.
+
+712
+00:39:53,257 --> 00:39:55,192
+Ok, isso não é justo comigo.
+
+713
+00:39:55,793 --> 00:39:57,795
+Com a gente. Quer dizer.
+
+714
+00:40:00,064 --> 00:40:02,266
+Olha, nós não estávamos tentando
+te pegar de surpresa.
+
+715
+00:40:02,266 --> 00:40:03,567
+Eu estava preocupado.
+
+716
+00:40:03,567 --> 00:40:05,870
+Você não respondeu a nada
+que eu te mandei.
+
+717
+00:40:05,870 --> 00:40:08,539
+Você parou para pensar que
+isso pode ter um motivo?
+
+718
+00:40:10,007 --> 00:40:12,376
+Eu consigo imaginar alguns motivos.
+
+719
+00:40:12,376 --> 00:40:14,879
+Ah, por favor. Não essa merda de novo!
+
+720
+00:40:14,879 --> 00:40:16,714
+Então, o que eu deveria pensar?
+
+721
+00:40:16,714 --> 00:40:18,916
+Eu te avisei para não vir aqui.
+
+722
+00:40:18,916 --> 00:40:21,652
+Mas você simplesmente não conseguiu
+me ouvir, né, Kathy?
+
+723
+00:40:23,487 --> 00:40:24,789
+Eu não posso te proteger.
+
+724
+00:40:26,257 --> 00:40:27,458
+Tom, só... bem, só...
+
+725
+00:40:27,458 --> 00:40:28,793
+Que merda!
+
+726
+00:40:28,793 --> 00:40:29,760
+(Kathy engasga)
+
+727
+00:40:29,760 --> 00:40:31,362
+Nada disso importa mais.
+
+728
+00:40:32,263 --> 00:40:33,931
+[Jess] Ei, vocês dois?
+
+729
+00:40:33,931 --> 00:40:35,900
+Que tal respirarmos fundo
+
+730
+00:40:35,900 --> 00:40:37,501
+e... nos acalmarmos um pouco.
+
+731
+00:40:37,501 --> 00:40:39,737
+Viemos até aqui por você, Tom.
+
+732
+00:40:39,737 --> 00:40:41,639
+Nós só queríamos saber
+que você estava bem.
+
+733
+00:40:43,274 --> 00:40:45,476
+Todos nós sabemos que você precisa
+de um pouco de carinho agora.
+
+734
+00:40:46,243 --> 00:40:48,813
+O que eu preciso é de uma cerveja, porra.
+
+735
+00:40:48,813 --> 00:40:52,316
+(música tensa)
+
+736
+00:40:55,085 --> 00:40:56,420
+(Caixa bate no chão)
+
+737
+00:40:56,420 --> 00:40:59,256
+(Garrafas tilintam)
+
+738
+00:41:01,392 --> 00:41:02,626
+Mark, você vem?
+
+739
+00:41:02,626 --> 00:41:04,328
+(música lenta e melancólica)
+
+740
+00:41:04,328 --> 00:41:05,329
+Hum...
+
+741
+00:41:06,964 --> 00:41:10,968
+(a música lenta e melancólica continua)
+
+742
+00:41:20,444 --> 00:41:21,979
+- (Mark suspira)
+- Você está bem?
+
+743
+00:41:21,979 --> 00:41:24,482
+Sim, não... estou bem.
+(limpa a garganta)
+
+744
+00:41:24,482 --> 00:41:25,850
+[Jess] Vamos nos acomodar.
+
+745
+00:41:27,117 --> 00:41:28,953
+(Kathy suspira)
+
+746
+00:41:28,953 --> 00:41:30,988
+(música tensa e melancólica)
+
+747
+00:41:30,988 --> 00:41:31,889
+(A porta fecha com um clique)
+
+748
+00:41:33,257 --> 00:41:38,028
+- (Gaivotas grasnam)
+- (música de suspense)
+
+749
+00:41:44,034 --> 00:41:45,102
+(Suspiro)
+
+750
+00:41:46,504 --> 00:41:49,573
+(a música de suspense continua)
+
+751
+00:41:49,573 --> 00:41:50,741
+(Mark geme)
+
+752
+00:41:50,741 --> 00:41:53,844
+(Sons de vento)
+
+753
+00:41:53,844 --> 00:41:57,581
+(música tensa e de suspense continua)
+
+754
+00:41:57,581 --> 00:41:59,884
+(Gritos de gaivotas)
+
+755
+00:41:59,884 --> 00:42:01,051
+(Mark suspira)
+
+756
+00:42:05,055 --> 00:42:07,691
+Olha, cara, eu...
+sinto muito por tudo isso.
+
+757
+00:42:08,459 --> 00:42:09,560
+Nós estamos apenas...
+
+758
+00:42:10,594 --> 00:42:12,062
+preocupados com você.
+
+759
+00:42:12,062 --> 00:42:15,132
+(música tensa)
+
+760
+00:42:15,132 --> 00:42:16,734
+Eu realmente sinto muito
+pela perda do seu pai.
+
+761
+00:42:18,168 --> 00:42:19,036
+Que se dane ele.
+
+762
+00:42:21,038 --> 00:42:24,575
+(Sons de vento)
+
+763
+00:42:24,575 --> 00:42:27,578
+- (Gritos de gaivotas)
+- (música sinistra)
+
+764
+00:42:27,578 --> 00:42:28,779
+Sabe, quando meu pai morreu,
+
+765
+00:42:29,547 --> 00:42:31,015
+eu não sabia o que fazer.
+
+766
+00:42:31,715 --> 00:42:33,884
+Eu só me sentia sozinho e assustado,
+
+767
+00:42:33,884 --> 00:42:36,186
+e... com medo.
+
+768
+00:42:37,354 --> 00:42:40,357
+A Jess foi ótima, mas, sabe,
+entre nós,
+
+769
+00:42:40,357 --> 00:42:42,426
+foi o trabalho que realmente ajudou.
+
+770
+00:42:43,427 --> 00:42:45,596
+Sério, nunca conte a ela
+que eu disse isso.
+
+771
+00:42:46,530 --> 00:42:48,766
+Mas é, o trabalho
+salvou o meu dia.
+
+772
+00:42:49,500 --> 00:42:52,102
+Devo ter produzido mais
+logo depois.
+
+773
+00:42:52,102 --> 00:42:53,737
+Talvez até de forma obsessiva. Hum.
+
+774
+00:42:54,572 --> 00:42:56,206
+(música sombria)
+
+775
+00:42:56,206 --> 00:42:58,876
+[Mark] Mas é, sabe, aquilo
+me deu algo em que me apoiar,
+
+776
+00:42:58,876 --> 00:43:00,277
+durante todo esse caos.
+
+777
+00:43:01,946 --> 00:43:04,815
+Espero que você consiga
+encontrar algo assim também.
+
+778
+00:43:04,815 --> 00:43:07,618
+(música sinistra)
+
+779
+00:43:07,618 --> 00:43:10,187
+[Mark] De qualquer forma, amigo,
+me deixa entrar de novo.
+
+780
+00:43:10,821 --> 00:43:12,256
+(Grunhidos) Te vejo em um minuto.
+
+781
+00:43:12,256 --> 00:43:14,959
+(música tensa)
+
+782
+00:43:14,959 --> 00:43:16,226
+Diga a ela que sinto muito.
+
+783
+00:43:16,927 --> 00:43:18,629
+- (gaivotas grasnando)
+- O que foi isso?
+
+784
+00:43:20,598 --> 00:43:23,000
+- Ah!
+- (gaivotas grasnando)
+
+785
+00:43:23,000 --> 00:43:27,638
+(música solene e tensa)
+- (som de ondas)
+
+786
+00:43:34,111 --> 00:43:37,982
+- (insetos cantando)
+- (fogo crepitando)
+
+787
+00:43:37,982 --> 00:43:39,750
+- [Jess] Ei, pessoal...
+- [Mark] Escutem, escutem,
+
+788
+00:43:39,750 --> 00:43:41,986
+porque, escutem, porque
+um dia isso vai ser útil.
+
+789
+00:43:41,986 --> 00:43:43,287
+Isso vai ser útil.
+
+790
+00:43:43,287 --> 00:43:47,791
+Todos nós queremos construir nossas vidas.
+
+791
+00:43:47,791 --> 00:43:49,793
+Você quer ter um bom portfólio,
+
+792
+00:43:50,394 --> 00:43:52,630
+e, bem,
+é disso que se trata tudo isso.
+
+793
+00:43:52,630 --> 00:43:53,964
+É o que eu tenho feito.
+
+794
+00:43:53,964 --> 00:43:55,699
+É no que eu tenho trabalhado: o port--
+
+795
+00:43:55,699 --> 00:43:57,334
+- Acho que você tem trabalhado...
+- Agora eu estou só...
+
+796
+00:43:57,334 --> 00:43:58,902
+- ...preparando.
+- ...bebendo um whisky.
+
+797
+00:43:58,902 --> 00:44:00,170
+Tentando fazer mais...
+
+798
+00:44:00,170 --> 00:44:01,305
+Qual o nome dele?
+
+799
+00:44:02,973 --> 00:44:04,575
+- Elijah? (risos)
+- Você é tão,
+
+800
+00:44:04,575 --> 00:44:05,709
+você é tão... Amor.
+
+801
+00:44:05,709 --> 00:44:07,678
+- Por que você não se senta?
+- Pode me trazer
+
+802
+00:44:07,678 --> 00:44:08,646
+um pouco de água, por favor?
+
+803
+00:44:08,646 --> 00:44:09,680
+- Sim.
+- Coloca, coloca isso...
+
+804
+00:44:09,680 --> 00:44:10,681
+Não!
+
+805
+00:44:10,681 --> 00:44:11,682
+- Isso é bom.
+- Mark!
+
+806
+00:44:11,682 --> 00:44:12,650
+Isso é bom.
+
+807
+00:44:12,650 --> 00:44:14,318
+- Ok.
+- Vamos enviar, vamos enviar para cima.
+
+808
+00:44:14,318 --> 00:44:15,519
+- Vamos enviar--
+- Exatamente.
+
+809
+00:44:15,519 --> 00:44:17,655
+- Vamos enviar para cima.
+- Isso, isso é uma ótima ideia.
+
+810
+00:44:17,655 --> 00:44:19,890
+Para... Para o homem lá em cima.
+
+811
+00:44:19,890 --> 00:44:21,191
+Você quer um marshmallow?
+
+812
+00:44:21,191 --> 00:44:22,459
+Eu adoraria (tose),
+
+813
+00:44:22,459 --> 00:44:23,994
+Eu adoraria
+comer todos os marshmallows.
+
+814
+00:44:23,994 --> 00:44:25,696
+(risos) Deixe-me te dar um marshmallow.
+
+815
+00:44:25,696 --> 00:44:26,864
+Me dá um marshmallow.
+
+816
+00:44:27,498 --> 00:44:28,699
+Mas faz direito, hein?
+
+817
+00:44:29,266 --> 00:44:31,602
+Nossa, isso fica muito legal em câmera lenta.
+
+818
+00:44:31,602 --> 00:44:32,703
+Ah, que bonito.
+
+819
+00:44:32,703 --> 00:44:34,204
+Seu rosto fica ótimo em câmera lenta.
+
+820
+00:44:34,738 --> 00:44:36,473
+Sério? Acho que sim.
+
+821
+00:44:36,473 --> 00:44:39,076
+Você está tentando tirar sua
+insígnia de fotografia?
+
+822
+00:44:39,076 --> 00:44:41,378
+Ah, como se esse sujeito
+pudesse ser um escoteiro.
+
+823
+00:44:41,879 --> 00:44:44,615
+[Kathy] Ah! Sim, ele era.
+
+824
+00:44:44,615 --> 00:44:46,750
+Só não chegou a ser um lobisco.
+
+825
+00:44:46,750 --> 00:44:48,652
+- (Mark exclama)
+- Espera, espera, espera, o quê?
+
+826
+00:44:48,652 --> 00:44:50,688
+Você quer dizer que
+não contou para ela a história
+
+827
+00:44:50,688 --> 00:44:53,290
+de como você foi
+amarrado a uma árvore
+
+828
+00:44:53,290 --> 00:44:55,726
+pelo seu grupo de escoteiros no acampamento?
+
+829
+00:44:55,726 --> 00:44:57,928
+Ah, você estava escondendo isso de mim, né?
+
+830
+00:44:57,928 --> 00:44:58,929
+(risada)
+
+831
+00:44:59,563 --> 00:45:00,898
+É, não, isso é...
+
+832
+00:45:01,498 --> 00:45:03,467
+uma lembrança à beira do lago
+que vale a pena brindar.
+
+833
+00:45:04,501 --> 00:45:05,369
+Na verdade...
+
+834
+00:45:06,937 --> 00:45:09,406
+foi em uma noite
+exatamente como esta.
+
+835
+00:45:09,406 --> 00:45:11,341
+Ok, eu vou te interromper agora.
+
+836
+00:45:11,341 --> 00:45:12,910
+Vamos deixar isso simples.
+
+837
+00:45:12,910 --> 00:45:14,011
+Cinco palavras:
+
+838
+00:45:14,778 --> 00:45:19,583
+árvore, corda, pasta de amendoim,
+gambás.
+
+839
+00:45:20,851 --> 00:45:22,886
+Isso é coisa do Senhor das Moscas.
+
+840
+00:45:22,886 --> 00:45:24,488
+Meu Deus. Você está bem?
+
+841
+00:45:24,488 --> 00:45:27,057
+Sim.
+Tudo bem, cuide-se, irmãzinha.
+
+842
+00:45:27,057 --> 00:45:29,259
+Isso foram seis palavras. Entendeu?
+
+843
+00:45:29,259 --> 00:45:32,362
+Manteiga de amendoim, duas palavras,
+idiota. É assim que se diz.
+
+844
+00:45:33,330 --> 00:45:35,365
+(Jess fala sem clareza,
+solta uma risadinha)
+
+845
+00:45:35,365 --> 00:45:37,668
+- (som de insetos)
+- (vento soprando)
+
+846
+00:45:37,668 --> 00:45:40,404
+(fogo crepitando)
+
+847
+00:45:46,210 --> 00:45:47,544
+Acho que deveríamos conversar?
+
+848
+00:45:49,813 --> 00:45:50,714
+Sim.
+
+849
+00:45:53,517 --> 00:45:54,752
+Eu senti sua falta.
+
+850
+00:45:58,355 --> 00:45:59,423
+Eu também senti sua falta.
+
+851
+00:46:00,424 --> 00:46:05,429
+- (vento soprando)
+- (fogo crepitando)
+
+852
+00:46:11,802 --> 00:46:12,703
+Vamos lá.
+
+853
+00:46:13,837 --> 00:46:15,572
+Você pode me dizer
+o que está acontecendo?
+
+854
+00:46:16,573 --> 00:46:17,775
+Por favor, só converse comigo.
+
+855
+00:46:19,276 --> 00:46:20,744
+Eu tentei te salvar.
+
+856
+00:46:20,744 --> 00:46:24,314
+(vento soprando)
+
+857
+00:46:24,314 --> 00:46:25,949
+Salvar de quê?
+
+858
+00:46:25,949 --> 00:46:27,751
+(fogo crepitando)
+
+859
+00:46:27,751 --> 00:46:29,253
+Por favor, só...
+
+860
+00:46:30,454 --> 00:46:31,655
+...conversa comigo, por favor.
+
+861
+00:46:32,990 --> 00:46:35,459
+Olha, a gente pode superar
+isso juntos. Tudo bem?
+
+862
+00:46:35,459 --> 00:46:37,795
+(som de insetos)
+
+863
+00:46:37,795 --> 00:46:38,829
+Eu--
+
+864
+00:46:40,964 --> 00:46:42,266
+Eu preciso de você.
+
+865
+00:46:43,400 --> 00:46:44,468
+Estou aqui mesmo.
+
+866
+00:46:45,202 --> 00:46:46,270
+Queria que você não estivesse.
+
+867
+00:46:48,105 --> 00:46:49,306
+Isso vai te consumir,
+
+868
+00:46:50,007 --> 00:46:51,675
+assim como está me consumindo.
+
+869
+00:46:52,676 --> 00:46:55,345
+Assim como está consumindo
+todo mundo que está perto disso.
+
+870
+00:46:56,580 --> 00:46:58,315
+Não. Não, sabe o quê?
+
+871
+00:46:59,349 --> 00:47:00,651
+E o que eu preciso?
+
+872
+00:47:01,185 --> 00:47:03,020
+Eu preciso de mais do que isso.
+
+873
+00:47:03,887 --> 00:47:06,623
+Eu não agi assim
+quando meu pai morreu.
+
+874
+00:47:07,791 --> 00:47:09,793
+Isso é tudo tão injusto.
+
+875
+00:47:10,294 --> 00:47:12,763
+Estou apenas pedindo para
+você se abrir um pouquinho
+
+876
+00:47:12,763 --> 00:47:14,131
+e me deixar entrar.
+
+877
+00:47:14,631 --> 00:47:15,866
+Viemos aqui para te ajudar,
+
+878
+00:47:15,866 --> 00:47:18,902
+e estou implorando,
+por favor, deixe-nos ajudar você.
+
+879
+00:47:19,903 --> 00:47:21,338
+Você não pode fazer isso sozinha.
+
+880
+00:47:21,338 --> 00:47:24,708
+Apenas nos permita ser a
+família que você sempre quis.
+
+881
+00:47:24,708 --> 00:47:26,443
+que você sempre desejou.
+
+882
+00:47:26,443 --> 00:47:29,680
+(música tensa e melancólica)
+
+883
+00:47:29,680 --> 00:47:32,182
+(Kathy falando)
+
+884
+00:47:32,182 --> 00:47:34,151
+É que, tipo,
+você só trabalha, trabalha,
+
+885
+00:47:34,151 --> 00:47:36,353
+e depois você trabalha, trabalha,
+trabalha.
+
+886
+00:47:37,054 --> 00:47:38,322
+Você pode me olhar?
+
+887
+00:47:38,889 --> 00:47:43,894
+- (música tensa e melancólica)
+- (Kathy falando)
+
+888
+00:47:52,069 --> 00:47:56,940
+(a música tensa e melancólica continua)
+
+889
+00:47:56,940 --> 00:48:00,711
+(Kathy continua falando)
+
+890
+00:48:09,253 --> 00:48:11,288
+(a música tensa e melancólica continua)
+
+891
+00:48:11,288 --> 00:48:13,857
+(Kathy continua falando)
+
+892
+00:48:13,857 --> 00:48:16,226
+(música tensa e melancólica, aumentando)
+
+893
+00:48:16,226 --> 00:48:17,728
+[Kathy]
+Eu simplesmente não entendo
+
+894
+00:48:17,728 --> 00:48:19,429
+como você pode
+jogar tudo fora
+
+895
+00:48:19,429 --> 00:48:21,365
+depois de tudo que passamos juntos,
+
+896
+00:48:21,365 --> 00:48:24,201
+e eu só estou pedindo para
+você me olhar!
+
+897
+00:48:24,201 --> 00:48:26,270
+Você pode me olhar
+pelo menos uma vez?
+
+898
+00:48:26,270 --> 00:48:28,505
+Você vai me olhar?
+
+899
+00:48:28,505 --> 00:48:30,240
+Olhe para mim!
+
+900
+00:48:30,240 --> 00:48:33,510
+(música tensa e melancólica)
+
+901
+00:48:36,914 --> 00:48:40,217
+- (crepitar do fogo)
+- (música solene e suave)
+
+902
+00:48:40,217 --> 00:48:42,953
+(vento uivando)
+
+903
+00:48:47,591 --> 00:48:50,527
+(crepitar do fogo)
+
+904
+00:48:56,099 --> 00:48:59,002
+(música tensa e suave)
+
+905
+00:49:07,110 --> 00:49:08,111
+Tom?
+
+906
+00:49:10,814 --> 00:49:13,016
+Eu vejo o quanto
+você está sofrendo agora.
+
+907
+00:49:14,818 --> 00:49:16,253
+Pode parecer que...
+
+908
+00:49:17,154 --> 00:49:18,755
+você precisa se agarrar à dor.
+
+909
+00:49:20,757 --> 00:49:22,726
+Mas você não precisa suportá-la
+sozinho.
+
+910
+00:49:23,660 --> 00:49:25,329
+Eu sei a dor que você está sentindo.
+
+911
+00:49:26,763 --> 00:49:28,732
+Você deve estar preocupado
+em nos machucar.
+
+912
+00:49:30,133 --> 00:49:31,969
+Tristeza, perda, raiva...
+
+913
+00:49:34,905 --> 00:49:36,273
+isso não é seu.
+
+914
+00:49:38,275 --> 00:49:40,010
+E eu sei que
+quando você está no fundo do poço,
+
+915
+00:49:40,010 --> 00:49:41,111
+é só isso que você consegue ver.
+
+916
+00:49:42,913 --> 00:49:44,147
+Mas eu prometo
+
+917
+00:49:44,848 --> 00:49:46,149
+que existe um jeito de sair dali.
+
+918
+00:49:48,285 --> 00:49:50,787
+(música tensa e solene)
+
+919
+00:49:50,787 --> 00:49:51,855
+Não há saída.
+
+920
+00:49:53,790 --> 00:49:54,691
+Agora não.
+
+921
+00:49:55,592 --> 00:49:57,661
+(crepitar do fogo)
+
+922
+00:49:57,661 --> 00:49:58,695
+Não para nós.
+
+923
+00:50:01,164 --> 00:50:02,065
+[Jess] Ei!
+
+924
+00:50:03,767 --> 00:50:04,968
+Você sabe como eu funciono.
+
+925
+00:50:06,303 --> 00:50:07,237
+(música solene)
+
+926
+00:50:07,237 --> 00:50:08,505
+Sempre existe um jeito.
+
+927
+00:50:11,208 --> 00:50:12,309
+Eu sou a prova disso.
+
+928
+00:50:15,045 --> 00:50:17,714
+(música suave e solene)
+
+929
+00:50:17,714 --> 00:50:19,850
+(Tom engolindo em seco)
+
+930
+00:50:19,850 --> 00:50:20,951
+[Jess] Olha só,
+
+931
+00:50:21,785 --> 00:50:23,220
+Vamos conversar sobre isso
+amanhã de manhã.
+
+932
+00:50:24,788 --> 00:50:25,989
+Não é o melhor momento.
+
+933
+00:50:28,425 --> 00:50:29,659
+Só lembre-se:
+
+934
+00:50:31,161 --> 00:50:32,829
+Podemos superar isso
+juntos.
+
+935
+00:50:32,829 --> 00:50:33,864
+Entendido?
+
+936
+00:50:33,864 --> 00:50:35,032
+(Estalido de fogo)
+
+937
+00:50:35,032 --> 00:50:36,900
+(música tensa)
+
+938
+00:50:36,900 --> 00:50:38,668
+[Tom]
+Isso está chamando todos nós agora.
+
+939
+00:50:39,569 --> 00:50:40,904
+(música dramática)
+
+940
+00:50:40,904 --> 00:50:43,040
+(Rugido da criatura)
+
+941
+00:50:43,040 --> 00:50:44,808
+(Ventilador girando)
+
+942
+00:50:44,808 --> 00:50:47,811
+(música de suspense)
+
+943
+00:50:51,181 --> 00:50:56,019
+- (Rosnado da criatura)
+- (Água espirrando)
+
+944
+00:50:56,019 --> 00:50:56,987
+(Tampa rachando)
+
+945
+00:50:56,987 --> 00:51:01,925
+- (Pio de pássaro)
+- (música de suspense)
+
+946
+00:51:03,393 --> 00:51:08,899
+- (Vento uivando)
+- (Grito de águia)
+
+947
+00:51:09,533 --> 00:51:11,134
+(a música de suspense continua)
+
+948
+00:51:11,134 --> 00:51:14,471
+(música suave e sinistra)
+
+949
+00:51:22,779 --> 00:51:26,283
+(a música suave e sinistra
+continua)
+
+950
+00:51:26,283 --> 00:51:29,686
+(música de suspense intensa)
+
+951
+00:51:29,686 --> 00:51:31,455
+- (música dramática)
+- [Jess] (ofegante) Mani?
+
+952
+00:51:31,455 --> 00:51:33,323
+Eu tenho algo para você.
+Algo que você precisa.
+
+953
+00:51:33,323 --> 00:51:35,025
+Fique longe.
+
+954
+00:51:35,025 --> 00:51:36,159
+(Respiração ofegante de Jess)
+
+955
+00:51:36,159 --> 00:51:37,961
+[Mani] Eu fiz isso especialmente para você.
+
+956
+00:51:37,961 --> 00:51:39,729
+Minha menininha especial.
+
+957
+00:51:39,729 --> 00:51:41,031
+Com mais cobertura.
+
+958
+00:51:41,031 --> 00:51:42,232
+Eu não preciso disso!
+
+959
+00:51:42,232 --> 00:51:45,035
+(música de suspense)
+
+960
+00:51:45,035 --> 00:51:47,704
+Você não pode mentir...
+Você não pode me enganar, Jess.
+
+961
+00:51:47,704 --> 00:51:49,739
+Não aqui! Não aqui!
+
+962
+00:51:49,739 --> 00:51:53,043
+(música tensa e de suspense)
+
+963
+00:51:53,043 --> 00:51:55,045
+(Efeitos sonoros de movimento na tela)
+
+964
+00:51:55,045 --> 00:51:59,349
+(a música tensa e de suspense continua)
+
+965
+00:52:03,253 --> 00:52:05,055
+Eu disse que não preciso disso!
+
+966
+00:52:05,822 --> 00:52:07,324
+Não minta para mim!
+
+967
+00:52:08,525 --> 00:52:11,094
+- (Mani rosna)
+- (música dramática intensa)
+
+968
+00:52:11,094 --> 00:52:13,330
+(Jess engasga, ofegante)
+
+969
+00:52:13,330 --> 00:52:16,600
+(Relógio tic tac suave)
+
+970
+00:52:25,208 --> 00:52:29,980
+(O relógio continua a ticar suavemente)
+
+971
+00:52:29,980 --> 00:52:33,083
+(Lençóis farfalham)
+
+972
+00:52:33,750 --> 00:52:34,851
+(Cama range)
+
+973
+00:52:39,689 --> 00:52:43,393
+- (Torneira chia)
+- (Água escorrendo)
+
+974
+00:52:48,698 --> 00:52:50,934
+(Engolindo em seco)
+
+975
+00:52:56,139 --> 00:52:57,541
+(Persianas rangem)
+
+976
+00:52:57,541 --> 00:53:00,877
+(música sinistra)
+
+977
+00:53:00,877 --> 00:53:04,114
+(música dramática suave)
+
+978
+00:53:08,952 --> 00:53:09,986
+(Persianas rangem)
+
+979
+00:53:13,590 --> 00:53:15,992
+Ei. Mark?
+
+980
+00:53:16,560 --> 00:53:18,328
+- Mark.
+- (Mark geme)
+
+981
+00:53:18,328 --> 00:53:19,262
+Mark, acorde!
+
+982
+00:53:19,262 --> 00:53:21,598
+(Mark murmurando)
+
+983
+00:53:21,598 --> 00:53:24,034
+(Mark ofega)
+
+984
+00:53:27,137 --> 00:53:32,576
+- (Ondas batendo)
+- (música de suspense)
+
+985
+00:53:32,576 --> 00:53:35,512
+(Insetos cantando)
+
+986
+00:53:37,614 --> 00:53:41,451
+(a música de suspense continua)
+
+987
+00:53:43,920 --> 00:53:45,055
+Tom?
+
+988
+00:53:45,055 --> 00:53:49,025
+(a música de suspense continua)
+
+989
+00:53:49,025 --> 00:53:50,026
+Tom?
+
+990
+00:53:50,026 --> 00:53:55,398
+- (Insetos cantando)
+- (Vento soprando)
+
+991
+00:53:56,766 --> 00:54:00,370
+(música tensa continua)
+
+992
+00:54:05,775 --> 00:54:07,244
+Tom, você está aí?
+
+993
+00:54:09,779 --> 00:54:11,781
+(coruja coaxando)
+
+994
+00:54:11,781 --> 00:54:15,085
+(música tensa continua)
+
+995
+00:54:15,085 --> 00:54:17,454
+- (insetos cantando)
+- (vento soprando)
+
+996
+00:54:17,454 --> 00:54:22,459
+- (sons de animais)
+- (música suave e sinistra)
+
+997
+00:54:24,327 --> 00:54:27,264
+(uivo de coiote)
+
+998
+00:54:27,264 --> 00:54:30,767
+(música tensa e suave)
+
+999
+00:54:36,039 --> 00:54:36,973
+(folhas farfalhando)
+
+1000
+00:54:36,973 --> 00:54:38,441
+- Não conseguiu dormir?
+- (música dramática)
+
+1001
+00:54:38,441 --> 00:54:40,677
+[Jess] (ofega) Meu Deus.
+O que você está fazendo aqui?
+
+1002
+00:54:40,677 --> 00:54:42,445
+- Me conectando.
+- Tom?
+
+1003
+00:54:42,445 --> 00:54:44,814
+O que está acontecendo com você?
+Eu não entendo.
+
+1004
+00:54:45,315 --> 00:54:46,616
+Você ainda não percebe.
+
+1005
+00:54:47,484 --> 00:54:48,652
+Vai perceber.
+
+1006
+00:54:49,886 --> 00:54:52,589
+Perceber o quê?
+O que eu deveria estar vendo?
+
+1007
+00:54:52,589 --> 00:54:54,958
+Eu lutei contra isso
+toda a minha vida,
+
+1008
+00:54:54,958 --> 00:54:56,359
+mas agora está claro para mim.
+
+1009
+00:54:57,060 --> 00:54:58,461
+É melhor se entregar.
+
+1010
+00:54:58,995 --> 00:55:01,998
+[Jess] Tom, espera.
+Você não está fazendo sentido nenhum.
+
+1011
+00:55:01,998 --> 00:55:03,900
+O que te tirou da cama?
+
+1012
+00:55:03,900 --> 00:55:06,002
+- Pesadelos?
+- (música tensa)
+
+1013
+00:55:06,002 --> 00:55:07,270
+[Jess] O quê...?
+
+1014
+00:55:07,270 --> 00:55:09,439
+O quê...? Tom. Espera!
+
+1015
+00:55:10,940 --> 00:55:13,977
+Está acontecendo, Jess.
+Você não pode controlar isso.
+
+1016
+00:55:15,679 --> 00:55:16,913
+Aproveite a vista.
+
+1017
+00:55:16,913 --> 00:55:18,381
+- (tapa)
+- (música tensa)
+
+1018
+00:55:18,381 --> 00:55:19,683
+- (Jess ofega)
+- (porta range)
+
+1019
+00:55:20,850 --> 00:55:22,118
+(porta range)
+
+1020
+00:55:22,118 --> 00:55:23,386
+(porta bate com força)
+
+1021
+00:55:23,386 --> 00:55:27,090
+(música tensa e misteriosa)
+
+1022
+00:55:35,565 --> 00:55:39,936
+(a música tensa e misteriosa continua)
+
+1023
+00:55:43,039 --> 00:55:47,410
+(música intensa, tensa e misteriosa)
+
+1024
+00:55:47,410 --> 00:55:49,646
+- (Canto de pássaros)
+- (Som de vento)
+
+1025
+00:55:49,646 --> 00:55:51,948
+(música lenta e tensa)
+
+1026
+00:55:51,948 --> 00:55:53,049
+(Porta bate com força)
+
+1027
+00:55:54,217 --> 00:55:56,519
+Ei! (risada)
+Você acordou cedo.
+
+1028
+00:55:59,656 --> 00:56:01,124
+Alô? (risada)
+
+1029
+00:56:01,124 --> 00:56:03,226
+(a música lenta e tensa continua)
+
+1030
+00:56:03,226 --> 00:56:04,127
+Jess?
+
+1031
+00:56:07,731 --> 00:56:08,832
+Jess?
+
+1032
+00:56:08,832 --> 00:56:13,436
+(a música lenta e tensa continua)
+
+1033
+00:56:16,773 --> 00:56:18,041
+- Ei!
+- (Jess engasga)
+
+1034
+00:56:18,041 --> 00:56:19,876
+(Jess respira com dificuldade)
+
+1035
+00:56:19,876 --> 00:56:22,045
+Você está... Você está bem?
+
+1036
+00:56:22,045 --> 00:56:24,347
+(Engasgos) Hum, um...
+
+1037
+00:56:26,149 --> 00:56:27,350
+Sim.
+
+1038
+00:56:27,350 --> 00:56:28,518
+Hum...
+
+1039
+00:56:29,786 --> 00:56:32,021
+Eu não me lembro de ter
+dormido ontem à noite.
+
+1040
+00:56:32,889 --> 00:56:34,157
+(Risada debochada)
+
+1041
+00:56:36,760 --> 00:56:37,994
+Sim, um...
+
+1042
+00:56:39,529 --> 00:56:40,630
+Nem eu.
+
+1043
+00:56:40,630 --> 00:56:42,866
+- (Canto de pássaros)
+- (Som de vento)
+
+1044
+00:56:42,866 --> 00:56:44,067
+Talvez tenha sido por causa de...
+
+1045
+00:56:45,435 --> 00:56:46,569
+...o whisky.
+
+1046
+00:56:48,037 --> 00:56:48,905
+É.
+
+1047
+00:56:51,441 --> 00:56:54,077
+Ei, um, (tosse)...
+
+1048
+00:56:55,912 --> 00:56:57,013
+Você quer...
+
+1049
+00:56:57,881 --> 00:56:58,882
+...dar uma volta?
+
+1050
+00:56:58,882 --> 00:57:02,085
+- Hum.
+- Eu só queria conversar.
+
+1051
+00:57:02,085 --> 00:57:04,487
+Ah, claro. (soluço)
+
+1052
+00:57:04,487 --> 00:57:07,390
+(som de vento)
+
+1053
+00:57:07,390 --> 00:57:09,926
+(sons de pássaros)
+
+1054
+00:57:09,926 --> 00:57:11,060
+(Kathy ri)
+
+1055
+00:57:12,295 --> 00:57:13,897
+(suspira) Olha, eu só...
+
+1056
+00:57:13,897 --> 00:57:15,498
+Eu realmente sinto
+que preciso explicar
+
+1057
+00:57:15,498 --> 00:57:17,500
+- aquela mensagem.
+- Isso não é da sua conta.
+
+1058
+00:57:17,500 --> 00:57:19,302
+- Eu...
+- [Kathy] Não, Tom e eu...
+
+1059
+00:57:19,302 --> 00:57:20,837
+- não estamos bem.
+- (Jess suspira)
+
+1060
+00:57:21,838 --> 00:57:22,972
+Há...
+
+1061
+00:57:23,740 --> 00:57:24,841
+um tempo.
+
+1062
+00:57:24,841 --> 00:57:26,843
+Mesmo antes de tudo isso acontecer.
+
+1063
+00:57:27,844 --> 00:57:29,045
+Nós só...
+
+1064
+00:57:29,045 --> 00:57:30,480
+Nos casamos muito jovens.
+
+1065
+00:57:31,981 --> 00:57:33,616
+Ou pelo menos eu estava.
+
+1066
+00:57:35,618 --> 00:57:37,620
+E eu o amo muito.
+
+1067
+00:57:38,288 --> 00:57:41,491
+Mesmo depois do que aconteceu
+ontem à noite, com...
+
+1068
+00:57:43,126 --> 00:57:44,160
+Às vezes...
+
+1069
+00:57:45,094 --> 00:57:47,831
+Eu simplesmente sinto
+que a distância entre nós
+
+1070
+00:57:47,831 --> 00:57:50,433
+e onde estamos em nossas vidas
+
+1071
+00:57:50,433 --> 00:57:52,001
+e as coisas que queremos,
+
+1072
+00:57:52,001 --> 00:57:53,803
+tudo isso nos causa muito estresse.
+
+1073
+00:57:53,803 --> 00:57:56,172
+E isso é completamente
+compreensível, mas...
+
+1074
+00:57:57,173 --> 00:57:58,541
+Por que não conversar com o Tom?
+
+1075
+00:57:59,142 --> 00:58:00,610
+Por que... por que esse cara?
+
+1076
+00:58:00,610 --> 00:58:02,412
+Não é nada sério.
+
+1077
+00:58:02,879 --> 00:58:04,113
+Nos conhecemos em uma festa.
+
+1078
+00:58:05,815 --> 00:58:07,016
+O Tom estava...
+
+1079
+00:58:08,451 --> 00:58:10,687
+viajando a trabalho de novo.
+
+1080
+00:58:11,788 --> 00:58:13,089
+Ficamos bêbados.
+
+1081
+00:58:13,089 --> 00:58:14,324
+Uma coisa levou à outra.
+
+1082
+00:58:16,292 --> 00:58:19,529
+Bem, quer dizer, aconteceram
+muitas coisas depois, mas...
+
+1083
+00:58:20,830 --> 00:58:23,800
+- (som de vento)
+- (som de pássaros)
+
+1084
+00:58:23,800 --> 00:58:25,034
+[Kathy] Eu estraguei tudo.
+
+1085
+00:58:25,802 --> 00:58:27,136
+Mais de uma vez.
+
+1086
+00:58:28,137 --> 00:58:29,205
+Eu não consigo parar.
+
+1087
+00:58:31,341 --> 00:58:32,442
+O Tom sabe?
+
+1088
+00:58:32,976 --> 00:58:34,711
+Oh, meu Deus, não. Quer dizer, tipo...
+
+1089
+00:58:35,378 --> 00:58:36,646
+o que isso faria?
+
+1090
+00:58:36,646 --> 00:58:39,048
+- (música tensa e de suspense)
+- (crepitar de lenha)
+
+1091
+00:58:39,048 --> 00:58:42,318
+(música dramática e intensa)
+
+1092
+00:58:45,688 --> 00:58:48,591
+(som de vento)
+
+1093
+00:58:48,591 --> 00:58:52,762
+(música tensa, emocionante
+e cheia de suspense)
+
+1094
+00:58:54,030 --> 00:58:56,866
+- Pai! Mãe, para!
+- Calma, meu amor!
+
+1095
+00:58:56,866 --> 00:59:00,303
+- (tampa se abre)
+- (música tensa e de suspense)
+
+1096
+00:59:00,303 --> 00:59:03,039
+- Ela precisa dos remédios.
+- (grito) Não!
+
+1097
+00:59:03,606 --> 00:59:05,074
+[Tom jovem] Mãe!
+
+1098
+00:59:05,074 --> 00:59:06,943
+(música tensa e de suspense)
+
+1099
+00:59:06,943 --> 00:59:08,945
+(música intensa e sombria)
+
+1100
+00:59:08,945 --> 00:59:12,482
+(música tensa e de suspense)
+
+1101
+00:59:14,584 --> 00:59:16,085
+(trovão)
+
+1102
+00:59:16,085 --> 00:59:17,887
+(ondas quebrando)
+
+1103
+00:59:17,887 --> 00:59:20,390
+(música tensa e de suspense continua)
+
+1104
+00:59:20,390 --> 00:59:23,493
+(batimento cardíaco)
+
+1105
+00:59:27,730 --> 00:59:31,634
+(música de suspense ameaçadora)
+
+1106
+00:59:37,907 --> 00:59:39,409
+(música dramática)
+
+1107
+00:59:39,409 --> 00:59:41,444
+- (som de pássaros)
+- (pássaros grasnando)
+
+1108
+00:59:41,444 --> 00:59:42,645
+E aí, seu idiota.
+
+1109
+00:59:43,346 --> 00:59:44,547
+[Mark] Tudo bem?
+
+1110
+00:59:46,115 --> 00:59:47,717
+Cara, você está péssimo.
+
+1111
+00:59:47,717 --> 00:59:49,185
+Estou ótima.
+
+1112
+00:59:50,620 --> 00:59:53,623
+Peguei os pelos daquele cachorro
+e a sujeira no meu rosto.
+
+1113
+00:59:54,557 --> 00:59:55,959
+(Mark engole em seco)
+
+1114
+00:59:55,959 --> 00:59:57,794
+Parece que você trouxe o cachorro inteiro.
+
+1115
+00:59:57,794 --> 01:00:00,430
+Sim. (soluça)
+Onde está a Jess?
+
+1116
+01:00:01,664 --> 01:00:03,433
+Nós só demos uma volta
+na floresta.
+
+1117
+01:00:04,067 --> 01:00:06,903
+Você... Você viu o Tom?
+
+1118
+01:00:07,570 --> 01:00:08,805
+(suspira) Não.
+
+1119
+01:00:10,139 --> 01:00:11,774
+Talvez ele tenha ido dar uma volta?
+
+1120
+01:00:11,774 --> 01:00:13,009
+Para a floresta?
+
+1121
+01:00:13,643 --> 01:00:14,777
+Droga!
+
+1122
+01:00:15,445 --> 01:00:16,479
+[Mark] Você está bem?
+
+1123
+01:00:17,146 --> 01:00:20,249
+Ah, não... Quer dizer, sim, eu só...
+
+1124
+01:00:20,249 --> 01:00:21,217
+hum, eu só...
+
+1125
+01:00:21,951 --> 01:00:23,419
+preciso encontrar o Tom.
+
+1126
+01:00:23,419 --> 01:00:24,420
+Fica melhor, amigo.
+
+1127
+01:00:24,988 --> 01:00:27,590
+♪ Eu vou ficar bem ♪
+
+1128
+01:00:28,992 --> 01:00:31,127
+♪ Quando o tempo melhorar ♪
+
+1129
+01:00:31,127 --> 01:00:32,428
+♪ E quando... ♪
+
+1130
+01:00:32,695 --> 01:00:36,232
+(música tensa)
+
+1131
+01:00:40,870 --> 01:00:42,939
+(som de pássaros)
+
+1132
+01:00:42,939 --> 01:00:45,642
+Essa cabana idiota,
+esse lago idiota.
+
+1133
+01:00:46,242 --> 01:00:47,310
+Tom!
+
+1134
+01:00:47,310 --> 01:00:50,346
+(música tensa)
+
+1135
+01:00:50,346 --> 01:00:52,348
+Tom? (ofega)
+
+1136
+01:00:53,950 --> 01:00:54,817
+Tom!
+
+1137
+01:00:55,685 --> 01:00:56,653
+(Kathy exclama)
+
+1138
+01:00:57,887 --> 01:00:58,821
+Eca.
+
+1139
+01:00:59,956 --> 01:01:02,291
+(suspira) Vou ter que levar
+tudo para a lavanderia.
+
+1140
+01:01:04,060 --> 01:01:05,028
+Tom?
+
+1141
+01:01:06,829 --> 01:01:08,464
+- Tom?
+- (galhos quebrando)
+
+1142
+01:01:10,033 --> 01:01:11,167
+Tem alguém aí?
+
+1143
+01:01:11,167 --> 01:01:13,269
+(música tensa)
+
+1144
+01:01:13,269 --> 01:01:16,339
+(Kathy ofegante)
+
+1145
+01:01:16,339 --> 01:01:17,473
+Clint?
+
+1146
+01:01:17,473 --> 01:01:19,609
+Espera, o que você está fazendo aqui?
+
+1147
+01:01:20,209 --> 01:01:21,444
+- Espera.
+- (música tensa)
+
+1148
+01:01:21,444 --> 01:01:23,212
+Você não pode estar aqui.
+Você recebeu todas as minhas mensagens?
+
+1149
+01:01:23,212 --> 01:01:24,313
+Eu só precisava te ver.
+
+1150
+01:01:24,313 --> 01:01:25,815
+- Não! Não, não, não.
+- Você está...
+
+1151
+01:01:25,815 --> 01:01:27,684
+- Eu penso em você.
+- Como você me encontrou?
+
+1152
+01:01:27,684 --> 01:01:29,052
+Não, o que está acontecendo agora?
+
+1153
+01:01:29,052 --> 01:01:30,753
+Não, não, você, você,
+você tem que ir.
+
+1154
+01:01:30,753 --> 01:01:32,188
+Sim, vamos embora.
+
+1155
+01:01:32,188 --> 01:01:33,523
+Podemos ficar juntas.
+
+1156
+01:01:34,390 --> 01:01:37,193
+Ei, eu sei que você sente o mesmo.
+
+1157
+01:01:37,193 --> 01:01:39,095
+Não, eu... (suspira)
+
+1158
+01:01:40,930 --> 01:01:42,665
+Eu preciso estar com meu marido.
+
+1159
+01:01:45,568 --> 01:01:47,003
+Escuta, eu já tomei minha decisão.
+
+1160
+01:01:49,539 --> 01:01:51,107
+Não existe escolha.
+
+1161
+01:01:51,107 --> 01:01:52,575
+Eu não posso ser vista com você.
+
+1162
+01:01:53,876 --> 01:01:55,511
+Nada pode ser visto.
+
+1163
+01:01:57,647 --> 01:01:58,514
+O quê?
+
+1164
+01:01:59,549 --> 01:02:01,350
+- Eu te vejo.
+- (Kathy engasga)
+
+1165
+01:02:01,350 --> 01:02:03,052
+(música tensa)
+
+1166
+01:02:03,052 --> 01:02:03,953
+Tom, por favor.
+
+1167
+01:02:04,721 --> 01:02:06,255
+Que merda está acontecendo?
+
+1168
+01:02:06,255 --> 01:02:07,390
+Tom, para!
+
+1169
+01:02:07,390 --> 01:02:10,026
+Que merda está acontecendo?
+Tom, por favor, pare.
+
+1170
+01:02:10,026 --> 01:02:11,494
+Olha pra mim, Kathy.
+
+1171
+01:02:11,494 --> 01:02:12,929
+(soluçando) Eu não entendo.
+
+1172
+01:02:12,929 --> 01:02:14,363
+[Tom] Olha para mim, Kathy.
+
+1173
+01:02:15,264 --> 01:02:16,766
+Olha para mim!
+
+1174
+01:02:16,766 --> 01:02:20,703
+- (som de carne sendo esmagada)
+- (música sinistra)
+
+1175
+01:02:20,703 --> 01:02:23,573
+- (som de tecido rasgando)
+- (Kathy gritando)
+
+1176
+01:02:23,573 --> 01:02:26,776
+(Kathy gritando)
+
+1177
+01:02:26,776 --> 01:02:28,444
+(Tom rosnando)
+
+1178
+01:02:28,444 --> 01:02:29,812
+(som de líquido escorrendo)
+
+1179
+01:02:29,812 --> 01:02:32,749
+(Kathy ofegante e tossindo)
+
+1180
+01:02:32,749 --> 01:02:35,251
+(música tensa)
+
+1181
+01:02:37,253 --> 01:02:38,721
+(o líquido continua a escorrer)
+
+1182
+01:02:38,721 --> 01:02:42,458
+(Kathy ofegante e tossindo)
+
+1183
+01:02:45,394 --> 01:02:47,897
+(Tom rugindo)
+
+1184
+01:02:49,565 --> 01:02:53,569
+- (Kathy engasgando)
+- (música tensa)
+
+1185
+01:02:53,569 --> 01:02:55,972
+(som de saco cheio de líquido sendo esmagado)
+
+1186
+01:02:55,972 --> 01:02:58,441
+(música estranha)
+
+1187
+01:02:58,441 --> 01:03:01,110
+(Kathy ofegante)
+
+1188
+01:03:04,914 --> 01:03:07,617
+(música dramática)
+
+1189
+01:03:09,018 --> 01:03:12,121
+- (Kathy continua ofegante)
+- (a música estranha continua)
+
+1190
+01:03:12,121 --> 01:03:14,857
+(música dramática)
+
+1191
+01:03:16,292 --> 01:03:19,962
+(música intensa e cheia de suspense)
+
+1192
+01:03:24,934 --> 01:03:29,872
+- (música sinistra e cheia de suspense)
+- (som de ondas)
+
+1193
+01:03:33,676 --> 01:03:38,681
+- (som do vento)
+- (folhas farfalhando)
+
+1194
+01:03:46,455 --> 01:03:51,460
+- (ondas quebrando)
+- (canto de pássaros)
+
+1195
+01:03:59,135 --> 01:04:02,839
+- (criatura roncando)
+- (música tensa)
+
+1196
+01:04:02,839 --> 01:04:04,173
+Que som é esse?
+
+1197
+01:04:05,608 --> 01:04:08,911
+(a música tensa continua)
+
+1198
+01:04:11,247 --> 01:04:13,983
+- (criatura rosnando)
+- (música dramática)
+
+1199
+01:04:13,983 --> 01:04:15,718
+(ondas quebrando)
+
+1200
+01:04:15,718 --> 01:04:20,723
+- (criatura roncando)
+- (som do vento)
+
+1201
+01:04:21,524 --> 01:04:26,529
+- (rugido da criatura)
+- (música tensa)
+
+1202
+01:04:28,164 --> 01:04:29,232
+Kathy!
+
+1203
+01:04:29,232 --> 01:04:31,868
+(música dramática intensa)
+
+1204
+01:04:31,868 --> 01:04:33,736
+(música tensa)
+
+1205
+01:04:33,736 --> 01:04:34,704
+Meu Deus.
+
+1206
+01:04:34,704 --> 01:04:38,107
+(criatura rosna)
+
+1207
+01:04:38,107 --> 01:04:39,742
+(soluços) Que merda?
+
+1208
+01:04:40,843 --> 01:04:43,779
+Mark! (chorando)
+
+1209
+01:04:43,779 --> 01:04:45,815
+Mark! (ofegante) Levanta!
+
+1210
+01:04:45,815 --> 01:04:46,749
+Levanta, Mark.
+
+1211
+01:04:46,749 --> 01:04:47,850
+- Jess!
+- Levanta.
+
+1212
+01:04:47,850 --> 01:04:49,585
+- O que está acontecendo, espera, o quê?
+- A Kathy está no lago.
+
+1213
+01:04:49,585 --> 01:04:51,387
+- Precisamos ir buscar a Kathy.
+- Espera, o que aconteceu?
+
+1214
+01:04:51,387 --> 01:04:52,588
+Ela foi puxada para dentro do lago,
+
+1215
+01:04:52,588 --> 01:04:54,156
+e o Tom... (ofega)
+algo está errado com o Tom.
+
+1216
+01:04:54,156 --> 01:04:56,058
+- O quê? O que você quer dizer?
+- Não, temos que ir.
+
+1217
+01:04:56,058 --> 01:04:57,260
+- Vamos!
+- Espera, Jess!
+
+1218
+01:04:57,260 --> 01:04:58,694
+(resmungos) Droga.
+
+1219
+01:04:58,694 --> 01:05:00,196
+Para onde você está indo?
+
+1220
+01:05:00,196 --> 01:05:01,931
+(música tensa)
+
+1221
+01:05:01,931 --> 01:05:03,399
+[Mark] Ah, você está bem.
+
+1222
+01:05:03,933 --> 01:05:04,901
+Sim.
+
+1223
+01:05:05,534 --> 01:05:06,903
+Por que não estaria?
+
+1224
+01:05:06,903 --> 01:05:08,371
+Eu te vi no lago.
+
+1225
+01:05:09,105 --> 01:05:10,506
+Amor, ela parece bem. Então...
+
+1226
+01:05:11,841 --> 01:05:13,042
+Eu sei o que eu vi.
+
+1227
+01:05:14,110 --> 01:05:15,144
+Tem certeza?
+
+1228
+01:05:16,412 --> 01:05:18,681
+Você parece fora de controle, Jess.
+
+1229
+01:05:19,515 --> 01:05:21,250
+Não me provoque, Kathy!
+
+1230
+01:05:22,151 --> 01:05:24,720
+(música tensa e sinistra)
+
+1231
+01:05:24,720 --> 01:05:27,623
+Amor, o que está acontecendo?
+Você parece estranha o dia todo.
+
+1232
+01:05:27,623 --> 01:05:29,759
+(ofegante) Vai se foder. Se foda!
+
+1233
+01:05:30,259 --> 01:05:31,394
+Eu estou indo embora!
+
+1234
+01:05:32,795 --> 01:05:34,297
+(gritos)
+
+1235
+01:05:34,297 --> 01:05:35,965
+- (a porta range e bate)
+- (música tensa)
+
+1236
+01:05:35,965 --> 01:05:37,733
+Estou muito ressaca para essa merda.
+
+1237
+01:05:37,733 --> 01:05:39,235
+Hum, eu vou conversar com ela.
+
+1238
+01:05:39,235 --> 01:05:40,303
+Jess?
+
+1239
+01:05:40,303 --> 01:05:42,605
+(música tensa)
+
+1240
+01:05:42,605 --> 01:05:43,806
+Jess?
+
+1241
+01:05:43,806 --> 01:05:45,308
+- (palmas nas mãos)
+- (garrafas tilintam)
+
+1242
+01:05:45,308 --> 01:05:50,279
+- (Jess ofegante)
+- (música tensa)
+
+1243
+01:05:51,914 --> 01:05:53,749
+(a porta range)
+
+1244
+01:05:54,483 --> 01:05:55,451
+(a porta bate)
+
+1245
+01:05:55,451 --> 01:05:57,086
+Ei, que diabos foi isso?
+
+1246
+01:05:57,086 --> 01:05:58,788
+Eu juro, eu vi o que vi.
+
+1247
+01:05:58,788 --> 01:06:00,156
+O que você acha que viu?
+
+1248
+01:06:00,156 --> 01:06:03,125
+Quer dizer, meu Deus, você
+está parecendo uma louca agora.
+
+1249
+01:06:03,125 --> 01:06:05,328
+Não, não. Você vê, tem algo errado aqui, ok?
+
+1250
+01:06:05,328 --> 01:06:07,363
+Eu só vi o Tom entrando
+no lago ontem à noite,
+
+1251
+01:06:07,363 --> 01:06:09,632
+e então, quando eu falei com ele,
+ele estava completamente instável.
+
+1252
+01:06:09,632 --> 01:06:11,467
+E hoje, a Kathy
+foi arrastada para o lago
+
+1253
+01:06:11,467 --> 01:06:12,835
+e o Tom não tem mais rosto!
+
+1254
+01:06:12,835 --> 01:06:15,137
+Quer dizer, que droga? Tem algo... esse som.
+
+1255
+01:06:15,137 --> 01:06:17,440
+- Que tipo de som é esse?
+- [Mark] Amor, amor, se acalma.
+
+1256
+01:06:17,440 --> 01:06:19,742
+Amor, amor, amor, olha, eu--
+eu-- estou do seu lado, ok?
+
+1257
+01:06:19,742 --> 01:06:21,978
+Eu-- eu-- eu quero estar
+com você em relação a isso,
+
+1258
+01:06:21,978 --> 01:06:25,181
+mas talvez você esteja
+assumindo muita coisa, ok?
+
+1259
+01:06:25,181 --> 01:06:26,949
+Talvez tudo isso seja demais
+para você.
+
+1260
+01:06:26,949 --> 01:06:29,018
+A loucura deles, a confusão
+que você tem no trabalho.
+
+1261
+01:06:29,018 --> 01:06:30,119
+Quer dizer, você sempre diz:
+
+1262
+01:06:30,119 --> 01:06:32,221
+"O estresse preguiça na nossa cabeça", né?
+
+1263
+01:06:34,123 --> 01:06:36,292
+Talvez isso não seja a pausa
+que a gente precisava.
+
+1264
+01:06:36,993 --> 01:06:39,662
+Né? (suspira) Quer dizer,
+a Kathy parece estar bem.
+
+1265
+01:06:39,662 --> 01:06:44,066
+(ofegante)
+A irmã do seu está pirando!
+
+1266
+01:06:44,633 --> 01:06:45,634
+Ok?
+
+1267
+01:06:45,634 --> 01:06:47,703
+Sim, eu concordo com você.
+Ela é meio louca.
+
+1268
+01:06:47,703 --> 01:06:48,738
+Tudo bem.
+
+1269
+01:06:48,738 --> 01:06:51,040
+Deixem elas serem loucas e estranhas juntas.
+
+1270
+01:06:51,040 --> 01:06:54,176
+Não! Não, não, ela está
+errada, ele está errado.
+
+1271
+01:06:54,176 --> 01:06:57,046
+Esse lugar é uma droga! Entendeu?
+
+1272
+01:06:57,046 --> 01:06:58,848
+Podemos ir embora? Vamos!
+
+1273
+01:06:58,848 --> 01:07:02,018
+Ah, sim. Ah, ok.
+
+1274
+01:07:02,852 --> 01:07:03,886
+Isso parece incrível.
+
+1275
+01:07:03,886 --> 01:07:05,187
+Vamos... Vamos fazer acontecer.
+
+1276
+01:07:05,187 --> 01:07:06,689
+Hum, eu vou subir as escadas.
+
+1277
+01:07:06,689 --> 01:07:09,058
+Eu vou tentar pegar sinal
+e ligar para o Carlos.
+
+1278
+01:07:09,058 --> 01:07:10,659
+Ele pode vir aqui e nos buscar, certo?
+
+1279
+01:07:10,659 --> 01:07:12,228
+Assim, a gente pode sair daqui de uma vez.
+
+1280
+01:07:12,228 --> 01:07:13,529
+Oh, meu Deus. Ok.
+
+1281
+01:07:13,529 --> 01:07:16,098
+Hum, por que você não começa a
+fazer as malas? Vai dar merda.
+
+1282
+01:07:16,098 --> 01:07:17,533
+Eu já volto, ok?
+
+1283
+01:07:17,533 --> 01:07:20,703
+Se eu demorar um pouco,
+é só ir caminhar na praia.
+
+1284
+01:07:20,703 --> 01:07:22,038
+Limpe a cabeça.
+
+1285
+01:07:22,038 --> 01:07:23,172
+Vai ficar tudo bem.
+
+1286
+01:07:23,172 --> 01:07:24,974
+Eu te amo. Ok?
+
+1287
+01:07:24,974 --> 01:07:25,975
+Por favor, apresse-se.
+
+1288
+01:07:29,578 --> 01:07:30,546
+(porta bate)
+
+1289
+01:07:30,546 --> 01:07:34,417
+(Mark ofegante e rindo)
+
+1290
+01:07:34,417 --> 01:07:37,653
+- (pássaros cantando)
+- (pássaros grasnando)
+
+1291
+01:07:37,653 --> 01:07:38,921
+(suspira e solta fungos)
+
+1292
+01:07:38,921 --> 01:07:40,122
+Certo. Não vai dar certo.
+
+1293
+01:07:41,891 --> 01:07:43,993
+(suspira e solta fungos)
+
+1294
+01:07:46,095 --> 01:07:50,032
+- (Mark resmunga)
+- (passos rápidos)
+
+1295
+01:07:51,700 --> 01:07:56,705
+- (zíper rangendo)
+- (música tensa e suave)
+
+1296
+01:07:57,306 --> 01:07:58,274
+(bolsa bate no chão)
+
+1297
+01:07:58,274 --> 01:08:01,110
+- Droga.
+- (música tensa e sinistra)
+
+1298
+01:08:01,110 --> 01:08:04,280
+(metal tilintando)
+
+1299
+01:08:04,280 --> 01:08:08,117
+(música tensa e sinistra continua)
+
+1300
+01:08:16,292 --> 01:08:20,129
+(música tensa e sinistra continua)
+
+1301
+01:08:26,569 --> 01:08:29,872
+(música tensa e suave)
+
+1302
+01:08:29,872 --> 01:08:32,074
+(música ameaçadora)
+
+1303
+01:08:32,074 --> 01:08:35,578
+"De fora, daquele caos que se move,
+
+1304
+01:08:36,579 --> 01:08:38,047
+promete a salvação.
+
+1305
+01:08:38,948 --> 01:08:40,950
+Das profundezas, da escuridão,
+
+1306
+01:08:42,618 --> 01:08:43,919
+seu tempo está chegando.
+
+1307
+01:08:46,355 --> 01:08:47,523
+Não haverá mais sonhos."
+
+1308
+01:08:47,523 --> 01:08:50,192
+(música ameaçadora e suave)
+
+1309
+01:08:50,192 --> 01:08:51,260
+(suspira)
+
+1310
+01:08:57,967 --> 01:08:59,768
+(música sinistra)
+
+1311
+01:08:59,768 --> 01:09:04,773
+- (música dramática intensa)
+- (vozes murmurando)
+
+1312
+01:09:07,143 --> 01:09:10,546
+(criatura rangendo)
+
+1313
+01:09:10,546 --> 01:09:14,817
+(música dramática intensa continua)
+
+1314
+01:09:17,219 --> 01:09:20,656
+(resmungos e suspiros)
+
+1315
+01:09:20,656 --> 01:09:21,757
+Está tudo bem?
+
+1316
+01:09:21,757 --> 01:09:25,628
+Tudo certo. (gemido) Se
+foda, sim, seu filho da puta!
+
+1317
+01:09:25,628 --> 01:09:26,929
+Ah! Me fodam.
+
+1318
+01:09:26,929 --> 01:09:28,497
+- (celular tocando)
+- Droga.
+
+1319
+01:09:28,497 --> 01:09:31,100
+(ofegante)
+
+1320
+01:09:33,802 --> 01:09:34,670
+Droga.
+
+1321
+01:09:35,571 --> 01:09:36,705
+Ah, um sinal.
+
+1322
+01:09:36,705 --> 01:09:38,541
+Tudo bem,
+só preciso de uma barra de sinal.
+
+1323
+01:09:38,541 --> 01:09:39,942
+Meu Deus do céu.
+
+1324
+01:09:40,676 --> 01:09:42,011
+- (som de notificação)
+- Ok.
+
+1325
+01:09:42,011 --> 01:09:44,947
+(ofegante) Carlos? Eu... Droga.
+
+1326
+01:09:44,947 --> 01:09:47,850
+Se você receber isso, pare
+o que estiver fazendo, ok?
+
+1327
+01:09:47,850 --> 01:09:50,352
+Eu... (suspira) Preciso de você, cara, ok?
+
+1328
+01:09:50,352 --> 01:09:52,254
+Só vem...
+Vou te enviar uma localização,
+
+1329
+01:09:52,254 --> 01:09:54,356
+e quando receber,
+simplesmente vá até lá.
+
+1330
+01:09:54,356 --> 01:09:56,258
+Pare tudo e
+vá logo, ok?
+
+1331
+01:09:56,258 --> 01:09:58,160
+Ok, vou continuar tentando ligar,
+
+1332
+01:09:58,160 --> 01:10:00,162
+mas não aguento mais (gemido)... Droga.
+
+1333
+01:10:00,162 --> 01:10:01,130
+(som de notificação)
+
+1334
+01:10:01,130 --> 01:10:02,364
+- (telefone tocando)
+- Droga.
+
+1335
+01:10:02,364 --> 01:10:03,666
+Atende, atende!
+
+1336
+01:10:03,666 --> 01:10:05,000
+- (Mark suspira)
+- (telefone tocando)
+
+1337
+01:10:05,000 --> 01:10:06,702
+- [Carlos] Alô? O que foi?
+- Carlos? Carlos?
+
+1338
+01:10:06,702 --> 01:10:07,670
+- Sim?
+- [Carlos] Oi?
+
+1339
+01:10:07,670 --> 01:10:08,804
+- Oi! (suspira)
+- [Carlos] Sim?
+
+1340
+01:10:08,804 --> 01:10:09,872
+Não, fica quieto um segundo.
+
+1341
+01:10:09,872 --> 01:10:10,906
+- Eu não consigo...
+- (som de bipe)
+
+1342
+01:10:10,906 --> 01:10:12,074
+Ah, que droga!
+
+1343
+01:10:12,608 --> 01:10:13,609
+(suspira) Tom?
+
+1344
+01:10:14,210 --> 01:10:15,077
+Oi, Tom!
+
+1345
+01:10:16,412 --> 01:10:17,680
+(porta range)
+
+1346
+01:10:17,680 --> 01:10:19,081
+(porta bate)
+
+1347
+01:10:19,081 --> 01:10:20,583
+Seu idiota.
+
+1348
+01:10:20,583 --> 01:10:23,452
+(porta range)
+
+1349
+01:10:23,452 --> 01:10:26,622
+(música sinistra e suave)
+
+1350
+01:10:26,622 --> 01:10:27,523
+Ok.
+
+1351
+01:10:29,925 --> 01:10:32,461
+(música suave, sinistra e tensa)
+
+1352
+01:10:32,461 --> 01:10:33,996
+(A porta range)
+
+1353
+01:10:33,996 --> 01:10:35,297
+(A porta bate com força)
+
+1354
+01:10:35,297 --> 01:10:39,001
+(música tensa e suave)
+
+1355
+01:10:41,103 --> 01:10:42,371
+(A porta range e bate)
+
+1356
+01:10:42,371 --> 01:10:43,439
+(Jess engasga)
+
+1357
+01:10:43,439 --> 01:10:46,442
+(música de suspense)
+
+1358
+01:10:48,244 --> 01:10:50,846
+(Pássaros cantando)
+
+1359
+01:10:55,551 --> 01:10:57,086
+(A porta range)
+
+1360
+01:10:57,086 --> 01:10:59,088
+- (Vento uivando)
+- (Pássaros piando)
+
+1361
+01:10:59,088 --> 01:11:00,122
+(A porta bate com força)
+
+1362
+01:11:01,223 --> 01:11:03,025
+Ei! (ofegante)
+
+1363
+01:11:03,025 --> 01:11:06,028
+(música de suspense)
+
+1364
+01:11:14,203 --> 01:11:18,040
+(a música de suspense continua)
+
+1365
+01:11:20,276 --> 01:11:22,978
+(Pássaros cantando)
+
+1366
+01:11:22,978 --> 01:11:25,914
+(Pássaros piando)
+
+1367
+01:11:25,914 --> 01:11:29,752
+(a música de suspense continua)
+
+1368
+01:11:30,886 --> 01:11:32,521
+Se controle, Jess.
+
+1369
+01:11:33,756 --> 01:11:34,990
+(A porta range)
+
+1370
+01:11:36,425 --> 01:11:37,960
+- (música tensa)
+- (Pássaros piando)
+
+1371
+01:11:37,960 --> 01:11:38,961
+(A porta bate com força)
+
+1372
+01:11:41,597 --> 01:11:44,833
+(Zíperes rangendo)
+
+1373
+01:11:48,270 --> 01:11:49,505
+(Bolsas batem no chão)
+
+1374
+01:11:49,505 --> 01:11:53,275
+(a música tensa continua)
+
+1375
+01:11:53,275 --> 01:11:54,677
+Ah, Mark.
+
+1376
+01:11:56,779 --> 01:11:57,913
+Onde você está?
+
+1377
+01:12:01,016 --> 01:12:03,652
+(música de suspense)
+
+1378
+01:12:05,688 --> 01:12:06,722
+[Mark] Jess?
+
+1379
+01:12:07,256 --> 01:12:08,290
+[Jess] Mark?
+
+1380
+01:12:08,924 --> 01:12:09,858
+[Mark] Jess?
+
+1381
+01:12:10,826 --> 01:12:11,860
+Mark?
+
+1382
+01:12:11,860 --> 01:12:16,865
+- (som de ondas fortes)
+- (música tensa)
+
+1383
+01:12:21,203 --> 01:12:22,104
+Alguém?
+
+1384
+01:12:24,173 --> 01:12:27,543
+- (as ondas continuam)
+- (a música tensa continua)
+
+1385
+01:12:27,543 --> 01:12:28,410
+Mark!
+
+1386
+01:12:30,312 --> 01:12:31,480
+[Mark] Jess?
+
+1387
+01:12:33,482 --> 01:12:35,417
+(música de suspense)
+
+1388
+01:12:35,417 --> 01:12:38,487
+- (rugido da criatura)
+- (música dramática)
+
+1389
+01:12:38,487 --> 01:12:41,223
+(vento forte)
+
+1390
+01:12:45,294 --> 01:12:46,161
+Mark!
+
+1391
+01:12:49,031 --> 01:12:51,533
+Mark! (soluços)
+
+1392
+01:12:51,533 --> 01:12:54,536
+(música de suspense)
+
+1393
+01:12:57,706 --> 01:12:58,774
+(Jess engasga)
+
+1394
+01:12:58,774 --> 01:13:02,611
+(música de suspense solene)
+
+1395
+01:13:06,215 --> 01:13:09,151
+(som de ondas fortes)
+
+1396
+01:13:09,151 --> 01:13:14,623
+(a música de suspense solene continua)
+
+1397
+01:13:14,623 --> 01:13:16,458
+- [Mark] (sussurrando) Jess!
+- Mark!
+
+1398
+01:13:16,458 --> 01:13:21,630
+(a música de suspense solene continua)
+
+1399
+01:13:23,098 --> 01:13:24,266
+[Mark] (sussurrando) Jess!
+
+1400
+01:13:25,401 --> 01:13:29,805
+(a música de suspense solene continua)
+
+1401
+01:13:31,473 --> 01:13:33,375
+[Mark] (sussurrando) Jess!
+
+1402
+01:13:33,909 --> 01:13:35,043
+[Jess] Mark! (soluços)
+
+1403
+01:13:35,043 --> 01:13:37,579
+(música dramática tensa)
+
+1404
+01:13:37,579 --> 01:13:40,616
+[Mani] Qual a utilidade de
+um farol se ele não funciona?
+
+1405
+01:13:41,750 --> 01:13:44,353
+(música dramática intensa)
+
+1406
+01:13:44,353 --> 01:13:45,387
+Mani?
+
+1407
+01:13:45,387 --> 01:13:46,955
+- [Mani] Você está vazia!
+- Não.
+
+1408
+01:13:46,955 --> 01:13:48,357
+[Mani] Você sempre estará vazia!
+
+1409
+01:13:48,357 --> 01:13:49,925
+Não. Fique longe!
+
+1410
+01:13:49,925 --> 01:13:53,462
+- (Mani rosnando)
+- (música dramática)
+
+1411
+01:13:53,462 --> 01:13:56,732
+(Jess gritando)
+
+1412
+01:13:56,732 --> 01:14:00,402
+(Monstro roncando)
+
+1413
+01:14:00,402 --> 01:14:03,739
+- (Jess choraminga)
+- (música dramática)
+
+1414
+01:14:03,739 --> 01:14:06,742
+(música de suspense)
+
+1415
+01:14:10,746 --> 01:14:11,680
+(Jess ofega)
+
+1416
+01:14:11,680 --> 01:14:15,451
+Mark! (Chorando) Mark, por favor!
+
+1417
+01:14:15,451 --> 01:14:16,985
+(Jess choraminga)
+
+1418
+01:14:16,985 --> 01:14:17,953
+(Porta bate com força)
+
+1419
+01:14:19,321 --> 01:14:23,659
+- (Jess choraminga)
+- (música tensa)
+
+1420
+01:14:23,659 --> 01:14:24,827
+(música sinistra e de suspense)
+
+1421
+01:14:24,827 --> 01:14:29,832
+- (Tom rosnando)
+- (Jess gritando)
+
+1422
+01:14:30,432 --> 01:14:33,435
+(Jess engasgando)
+
+1423
+01:14:33,435 --> 01:14:34,803
+(Tom rosnando)
+
+1424
+01:14:34,803 --> 01:14:36,071
+- (Passo pesado)
+- (Jess berra)
+
+1425
+01:14:36,071 --> 01:14:37,673
+- (Tom cai com força)
+- (Garrafas tilintam)
+
+1426
+01:14:37,673 --> 01:14:40,342
+(música tensa e sinistra)
+
+1427
+01:14:40,342 --> 01:14:41,610
+Vai se foder, Tom!
+
+1428
+01:14:42,177 --> 01:14:43,145
+Vai se foder com seu lago!
+
+1429
+01:14:43,145 --> 01:14:45,347
+- (Faca corta o ar)
+- (música dramática)
+
+1430
+01:14:45,347 --> 01:14:47,516
+(Jess ofega)
+
+1431
+01:14:47,516 --> 01:14:49,618
+(música dramática e tensa)
+
+1432
+01:14:49,618 --> 01:14:51,086
+(Tom rosnando)
+
+1433
+01:14:51,086 --> 01:14:52,287
+(Jess grita)
+
+1434
+01:14:52,821 --> 01:14:54,690
+(Jess choraminga)
+
+1435
+01:14:54,690 --> 01:14:57,025
+- (Jess ofegante)
+- (música tensa)
+
+1436
+01:14:57,025 --> 01:14:58,460
+(Porta bate com força)
+
+1437
+01:14:58,460 --> 01:15:01,964
+(música de suspense e tensão)
+
+1438
+01:15:05,367 --> 01:15:06,902
+- (Vento soprando)
+- (Folhas farfalhando)
+
+1439
+01:15:06,902 --> 01:15:09,171
+(metal tilintando)
+
+1440
+01:15:09,171 --> 01:15:13,342
+(a música de suspense continua)
+
+1441
+01:15:13,342 --> 01:15:16,345
+(soluços) Não! Não.
+
+1442
+01:15:16,345 --> 01:15:17,679
+(som de metal batendo)
+
+1443
+01:15:17,679 --> 01:15:20,482
+(música tensa e de suspense continua)
+
+1444
+01:15:20,482 --> 01:15:22,718
+(pássaros cantando)
+
+1445
+01:15:22,718 --> 01:15:25,721
+(sangue escorrendo)
+
+1446
+01:15:25,721 --> 01:15:27,222
+(Jess soluçando)
+
+1447
+01:15:27,222 --> 01:15:31,527
+(música tensa e de suspense continua)
+
+1448
+01:15:34,129 --> 01:15:36,698
+(Jess soluçando)
+
+1449
+01:15:38,667 --> 01:15:40,602
+[gritos] Não!
+
+1450
+01:15:42,538 --> 01:15:44,306
+Não!
+
+1451
+01:15:45,173 --> 01:15:49,211
+(gritando)
+
+1452
+01:15:50,212 --> 01:15:52,881
+(soluços)
+
+1453
+01:15:52,881 --> 01:15:55,484
+(ofegante)
+
+1454
+01:16:02,024 --> 01:16:03,425
+(soluçando)
+
+1455
+01:16:03,425 --> 01:16:06,628
+(gritando)
+
+1456
+01:16:06,628 --> 01:16:11,333
+- (ofegante)
+- (música tensa)
+
+1457
+01:16:11,333 --> 01:16:12,868
+- (madeira rangendo)
+- (corpo caindo)
+
+1458
+01:16:12,868 --> 01:16:15,037
+(folhas farfalhando)
+
+1459
+01:16:15,037 --> 01:16:20,042
+- (corpo se contorcendo)
+- (música tensa)
+
+1460
+01:16:22,110 --> 01:16:23,545
+(ofegante)
+
+1461
+01:16:23,545 --> 01:16:26,381
+(corpo batendo)
+
+1462
+01:16:26,381 --> 01:16:29,418
+(música tensa)
+
+1463
+01:16:29,418 --> 01:16:32,554
+- (Jess fungando)
+- (música de suspense)
+
+1464
+01:16:32,554 --> 01:16:35,123
+(Jess ofegante)
+
+1465
+01:16:36,959 --> 01:16:41,063
+- (vento uivando)
+- (música sinistra e de suspense)
+
+1466
+01:16:41,063 --> 01:16:42,431
+[Mark] Jess.
+
+1467
+01:16:43,932 --> 01:16:48,937
+- Mark! (soluçando)
+- (música solene)
+
+1468
+01:16:51,440 --> 01:16:53,909
+Oh, me desculpe. Eu, oh!
+
+1469
+01:16:53,909 --> 01:16:55,243
+(ondas batendo)
+
+1470
+01:16:55,243 --> 01:16:56,678
+Eu achei que tinha perdido você.
+
+1471
+01:16:59,081 --> 01:17:00,148
+O que foi?
+
+1472
+01:17:02,250 --> 01:17:04,786
+(som de ondas quebrando)
+
+1473
+01:17:04,786 --> 01:17:05,854
+O que está acontecendo?
+
+1474
+01:17:07,623 --> 01:17:09,157
+(soluços) O que está acontecendo?
+
+1475
+01:17:09,157 --> 01:17:10,859
+(música solene)
+
+1476
+01:17:10,859 --> 01:17:13,795
+(soluços) O quê?
+
+1477
+01:17:13,795 --> 01:17:17,466
+(música de suspense intensa)
+
+1478
+01:17:21,403 --> 01:17:26,408
+- (Jess soluça)
+- (música dramática)
+
+1479
+01:17:29,945 --> 01:17:31,013
+(música de suspense)
+
+1480
+01:17:31,013 --> 01:17:32,881
+Você não pode controlar isso, Jess.
+
+1481
+01:17:35,050 --> 01:17:36,051
+Apenas deixe ir.
+
+1482
+01:17:36,985 --> 01:17:38,453
+- Deixe ir.
+- (soluços) Não!
+
+1483
+01:17:39,021 --> 01:17:40,589
+Não! (soluçando)
+
+1484
+01:17:40,589 --> 01:17:45,327
+- (Tom rosnando)
+- (Jess gritando)
+
+1485
+01:17:45,327 --> 01:17:49,464
+- (som de faca cortando o ar)
+- (Jess gritando)
+
+1486
+01:17:49,464 --> 01:17:53,035
+- (som de carne sendo esmagada)
+- (música tensa)
+
+1487
+01:17:53,035 --> 01:17:55,203
+(Jess gritando)
+
+1488
+01:17:55,203 --> 01:17:57,005
+- (ossos quebrando)
+- (faca cortando)
+
+1489
+01:17:57,005 --> 01:18:02,010
+- (Tom rosnando)
+- (vento uivando)
+
+1490
+01:18:05,814 --> 01:18:10,919
+- (ondas uivando)
+- (música tensa)
+
+1491
+01:18:10,919 --> 01:18:13,689
+(música dramática)
+
+1492
+01:18:21,029 --> 01:18:23,865
+(ondas uivando)
+
+1493
+01:18:31,840 --> 01:18:36,845
+- (som de carne sendo esmagada)
+- (música dramática intensa)
+
+1494
+01:18:43,085 --> 01:18:47,189
+(música dramática intensa e crescente)
+
+1495
+01:18:50,192 --> 01:18:52,394
+- (som de carne sendo esmagada)
+- Pare!
+
+1496
+01:18:52,394 --> 01:18:56,198
+- Pare, você monstro!
+- (música dramática intensa)
+
+1497
+01:18:56,198 --> 01:18:59,101
+(som de carne sendo esmagada)
+
+1498
+01:19:00,702 --> 01:19:04,906
+(a música dramática intensa continua)
+
+1499
+01:19:10,612 --> 01:19:11,813
+(ondas uivando)
+
+1500
+01:19:11,813 --> 01:19:14,916
+(música sombria e tensa)
+
+1501
+01:19:20,222 --> 01:19:23,692
+(sons de ondas)
+
+1502
+01:19:23,692 --> 01:19:26,762
+(música tensa e sombria)
+
+1503
+01:19:30,365 --> 01:19:32,467
+(música dramática)
+
+1504
+01:19:32,467 --> 01:19:33,935
+(sons de ondas)
+
+1505
+01:19:33,935 --> 01:19:38,907
+- (rugido da criatura)
+- (estalidos de madeira)
+
+1506
+01:19:39,541 --> 01:19:42,010
+(música tensa)
+
+1507
+01:19:42,978 --> 01:19:45,280
+(sons de ondas)
+
+1508
+01:19:45,280 --> 01:19:50,285
+- (estalidos de madeira)
+- (música tensa)
+
+1509
+01:19:54,156 --> 01:19:57,826
+(música intensa e cheia de suspense)
+
+1510
+01:19:59,995 --> 01:20:02,297
+- (música dramática)
+- (trovão)
+
+1511
+01:20:02,297 --> 01:20:06,001
+- (vozes murmurando)
+- (música tensa)
+
+1512
+01:20:06,001 --> 01:20:07,102
+[Kathy] Jess.
+
+1513
+01:20:07,102 --> 01:20:08,136
+(Jess chora)
+
+1514
+01:20:08,136 --> 01:20:09,771
+Está esperando por você.
+
+1515
+01:20:10,338 --> 01:20:13,275
+Não haverá mais dor, não haverá mais tempo.
+
+1516
+01:20:15,010 --> 01:20:16,444
+[Mark] Deixe ir, como nós.
+
+1517
+01:20:17,112 --> 01:20:18,613
+Vai ficar tudo bem, vai ficar tudo bem.
+
+1518
+01:20:19,314 --> 01:20:21,817
+(música tensa)
+
+1519
+01:20:25,654 --> 01:20:27,355
+(criatura ruge)
+
+1520
+01:20:27,355 --> 01:20:30,458
+(sons de ondas)
+
+1521
+01:20:30,458 --> 01:20:34,029
+(música solene e cheia de suspense)
+
+1522
+01:20:38,433 --> 01:20:42,704
+(ondas quebrando)
+
+1523
+01:20:42,704 --> 01:20:46,074
+(água borbulhando)
+
+1524
+01:20:46,074 --> 01:20:50,512
+(a música solene e cheia
+de suspense continua)
+
+1525
+01:20:53,915 --> 01:20:56,685
+(água borbulhando)
+
+1526
+01:20:57,986 --> 01:21:02,390
+(a música solene e cheia
+de suspense continua)
+
+1527
+01:21:10,899 --> 01:21:15,337
+(a música solene e cheia
+de suspense continua)
+
+1528
+01:21:23,345 --> 01:21:25,747
+(água borbulhando)
+
+1529
+01:21:25,747 --> 01:21:28,516
+(música tocante)
+
+1530
+01:21:36,825 --> 01:21:40,362
+(a música tocante continua)
+
+1531
+01:21:40,362 --> 01:21:43,265
+(trovão)
+
+1532
+01:21:46,234 --> 01:21:49,237
+(cantores murmurando)
+
+1533
+01:21:50,272 --> 01:21:53,875
+(música melancólica continua)
+
+1534
+01:22:02,050 --> 01:22:05,687
+(música melancólica continua)
+
+1535
+01:22:05,687 --> 01:22:09,424
+(cantores continuam murmurando)
+
+1536
+01:22:17,599 --> 01:22:20,702
+(música melancólica continua)
+
+1537
+01:22:20,702 --> 01:22:24,439
+(cantores continuam murmurando)
+
+1538
+01:22:26,074 --> 01:22:28,343
+(música tensa)
+
+1539
+01:22:28,343 --> 01:22:32,447
+(cantores continuam murmurando)
+
+1540
+01:22:32,447 --> 01:22:35,350
+(trovão)
+
+1541
+01:22:43,758 --> 01:22:46,795
+(música tensa continua)
+
+1542
+01:22:46,795 --> 01:22:49,497
+(água borbulhando)
+
+1543
+01:22:53,969 --> 01:22:58,974
+- (criatura rangendo)
+- (luz zunindo)
+
+1544
+01:22:59,975 --> 01:23:02,010
+(criatura ruge)
+
+1545
+01:23:02,010 --> 01:23:03,178
+(música sinistra e tensa)
+
+1546
+01:23:03,178 --> 01:23:08,483
+- (cantores murmurando)
+- (criatura gemendo)
+
+1547
+01:23:13,455 --> 01:23:15,490
+(música intensa e tensa)
+
+1548
+01:23:15,490 --> 01:23:17,125
+(criatura gemendo)
+
+1549
+01:23:17,125 --> 01:23:20,161
+(cantores murmurando)
+
+1550
+01:23:21,329 --> 01:23:26,167
+(música intensa e tensa continua)
+
+1551
+01:23:30,405 --> 01:23:33,375
+(música sinistra)
+
+1552
+01:23:33,375 --> 01:23:35,977
+(som agudo)
+
+1553
+01:23:40,382 --> 01:23:44,386
+(música lenta, solene e tensa)
+
+1554
+01:23:52,894 --> 01:23:57,732
+(música lenta, solene e tensa continua)
+
+1555
+01:24:06,074 --> 01:24:10,912
+(música lenta, solene e tensa continua)
+
+1556
+01:24:19,421 --> 01:24:24,259
+(música lenta, solene e tensa continua)
+
+1557
+01:24:32,734 --> 01:24:37,572
+(música lenta, solene e tensa continua)
+
+1558
+01:24:46,414 --> 01:24:51,252
+(música lenta, solene e tensa continua)
+
+1559
+01:24:59,694 --> 01:25:04,499
+(música lenta, solene e tensa continua)
+
+1560
+01:25:12,774 --> 01:25:17,612
+(música lenta, solene e tensa continua)
+
+1561
+01:25:26,821 --> 01:25:30,758
+(música lenta, solene e tensa continua)
+
+1562
+01:25:39,000 --> 01:25:43,838
+(música lenta, solene e tensa continua)
+
+1563
+01:25:45,974 --> 01:25:48,643
+(música solene)
+
+1564
+01:25:57,385 --> 01:26:00,922
+(a música solene continua)
+
+1565
+01:26:10,532 --> 01:26:14,502
+(música lenta, solene e tensa)
+
+1566
+01:26:23,311 --> 01:26:28,149
+(música lenta, solene e tensa continua)
+
+1567
+01:26:36,424 --> 01:26:41,262
+(música lenta, solene e tensa continua)
+
+1568
+01:26:50,205 --> 01:26:55,043
+(música lenta, solene e tensa continua)
+
+1569
+01:27:03,418 --> 01:27:08,256
+(música lenta, solene e tensa continua)
+
+1570
+01:27:16,864 --> 01:27:21,703
+(música lenta, solene e tensa continua)
+
+1571
+01:27:25,273 --> 01:27:28,276
+(música suave e melancólica)
+
+1572
+01:27:35,049 --> 01:27:37,318
+(Sem áudio)
